@@ -1,0 +1,5 @@
+{
+  "mc": "White background, pale blue blocks, serif typography. MC: position P -> velocity PID -> acceleration/yaw to thrust and quaternion -> quaternion attitude P -> angular-rate PID -> allocation. Separate thrust bypass into allocation. Actual model-based nominal flow; omit rates and transition mixing.",
+  "fw": "White background, pale blue blocks, serif typography. FW: airspeed PI -> thrust conversion -> allocation; altitude P -> climb-rate PI plus pitch feedforward -> attitude PID -> rate PID -> allocation; L1 roll reference feeds attitude; coordinated-turn yaw rate feeds rate control.",
+  "fw_correction": "Remove p,q,r from r_sp wire; add a distinct downward measured p,q,r feedback arrow into top of Body Rate Control, preserving all remaining blocks, labels and wires."
+}

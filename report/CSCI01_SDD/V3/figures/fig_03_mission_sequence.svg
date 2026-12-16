@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="1490" viewBox="0 0 1680 1490" role="img"><title>ROI 계산에서 START와 착륙 완료까지의 시퀀스</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 3. ROI 계산에서 START와 착륙 완료까지의 시퀀스</text>
+<rect x="12" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="90.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">사용자</text>
+<polyline points="90,155 90,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="222" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="300.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">GCS / GUI</text>
+<polyline points="300,155 300,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="432" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="510.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionNode</text>
+<polyline points="510,155 510,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="642" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="720.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">Path Planner</text>
+<polyline points="720,155 720,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="852" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="930.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">Supervisor</text>
+<polyline points="930,155 930,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="1062" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1140.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">ROS2 Relay</text>
+<polyline points="1140,155 1140,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="1272" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1350.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">Simulink</text>
+<polyline points="1350,155 1350,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<rect x="1482" y="90" width="156" height="65" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1560.0" y="120" font-size="18" font-weight="normal" text-anchor="middle" fill="#172b4d">Gazebo</text>
+<polyline points="1560,155 1560,1370" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<polyline points="90,205 300,205" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M288.0,200.0 L300,205 L288.0,210.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="195.0" y="197" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">ROI 설정</text>
+<polyline points="300,253 510,253" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M498.0,248.0 L510,253 L498.0,258.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="245" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">경로 계산 / configure</text>
+<polyline points="510,301 720,301" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M708.0,296.0 L720,301 L708.0,306.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="615.0" y="293" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">후보 계산 (라이브러리)</text>
+<polyline points="720,349 510,349" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M522.0,354.0 L510,349 L522.0,344.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="615.0" y="341" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">최종 경로·설정</text>
+<polyline points="510,397 300,397" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M312.0,402.0 L300,397 L312.0,392.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="389" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">plan / Preview</text>
+<polyline points="300,445 510,445" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M498.0,440.0 L510,445 L498.0,450.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="437" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">APPLY · 임무 고정</text>
+<polyline points="90,493 300,493" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M288.0,488.0 L300,493 L288.0,498.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="195.0" y="485" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">START</text>
+<polyline points="300,541 510,541" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M498.0,536.0 L510,541 L498.0,546.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="533" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">start 서비스</text>
+<polyline points="510,589 930,589" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M918.0,584.0 L930,589 L918.0,594.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="720.0" y="581" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">준비 · 임무 실행</text>
+<polyline points="510,637 1350,637" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1338.0,632.0 L1350,637 L1338.0,642.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="930.0" y="629" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">자동 제어권 획득 (SetBool)</text>
+<polyline points="930,685 510,685" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M522.0,690.0 L510,685 L522.0,680.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="720.0" y="677" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">ENGINE_START 요청</text>
+<polyline points="510,733 1140,733" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1128.0,728.0 L1140,733 L1128.0,738.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="825.0" y="725" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">command10</text>
+<polyline points="1140,781 1350,781" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1338.0,776.0 L1350,781 L1338.0,786.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1245.0" y="773" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">검증된 명령 전달</text>
+<polyline points="1350,829 1560,829" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1548.0,824.0 L1560,829 L1548.0,834.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1455.0" y="821" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">MC 이륙 → 정천이 → FW 비행</text>
+<polyline points="1560,877 1350,877" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M1362.0,882.0 L1350,877 L1362.0,872.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1455.0" y="869" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">센서·기체 상태</text>
+<polyline points="1350,925 510,925" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M522.0,930.0 L510,925 L522.0,920.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="930.0" y="917" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">raw27 / 실제 모드</text>
+<polyline points="510,973 930,973" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M918.0,968.0 L930,973 L918.0,978.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="720.0" y="965" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">상태에 따른 다음 단계</text>
+<polyline points="1350,1021 1560,1021" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1548.0,1016.0 L1560,1021 L1548.0,1026.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1455.0" y="1013" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">역천이 → MC Home 접근 → 착륙</text>
+<polyline points="90,1069 300,1069" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M288.0,1064.0 L300,1069 L288.0,1074.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="195.0" y="1061" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">지면 접촉 확인</text>
+<polyline points="300,1117 510,1117" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M498.0,1112.0 L510,1117 L498.0,1122.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="1109" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">confirm_touchdown 서비스</text>
+<polyline points="510,1165 1140,1165" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1128.0,1160.0 L1140,1165 L1128.0,1170.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="825.0" y="1157" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">FLIGHT_STOP → ENGINE_STOP</text>
+<polyline points="1140,1213 1350,1213" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1338.0,1208.0 L1350,1213 L1338.0,1218.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1245.0" y="1205" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">명령 전달</text>
+<polyline points="1350,1261 510,1261" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M522.0,1266.0 L510,1261 L522.0,1256.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="930.0" y="1253" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">EngineOff 관측</text>
+<polyline points="510,1309 300,1309" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M312.0,1314.0 L300,1309 L312.0,1304.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="405.0" y="1301" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b4d">COMPLETE</text>
+<text x="35" y="1415" font-size="19" font-weight="normal" text-anchor="start" fill="#172b4d">모드 요청·구동기·피드백 루프를 단계 묶음으로 표시. Planner·Supervisor는 별도 ROS2 노드가 아닌 내부 구현체.</text>
+<text x="35" y="1460" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: recon_interface.cpp, live_sequence.cpp, supervisor_flight.cpp, command_interface_node.py</text>
+</g></svg>

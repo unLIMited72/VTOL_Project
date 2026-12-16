@@ -1,0 +1,92 @@
+[
+  {
+    "number": 11,
+    "title": "Actuator Allocation and Mixing",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-5afdd36d-d108-4229-ae11-0a5beb16dcfa.png",
+    "file": "fig_11_actuator_allocation_and_mixing.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "e3a6398bc62af828ac7244fde38959eb5ebde872721ba72727299de960c3574d"
+  },
+  {
+    "number": 12,
+    "title": "Rectangular ROI Path Generation",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-c638378a-9165-41a3-a1e3-91aa0c288812.png",
+    "file": "fig_12_rectangular_roi_path_generation.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "15ad4d1cdc9d24c18a239756d5cdebf0e573948eb99c85a891aa2605cbe48163"
+  },
+  {
+    "number": 13,
+    "title": "Route Points and Sequential Segment Tracking",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-de49f56a-073e-4877-abe2-4dcc4ef12a7b.png",
+    "file": "fig_13_route_points_and_sequential_segment_tracking.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "9494e620d397e2348e4d6c3bcda7317222bf8a49d72e4b46cacdd05562d367e5"
+  },
+  {
+    "number": 14,
+    "title": "MC Home Approach and Landing Guidance",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-1aa14f49-ec7d-422f-b038-c883b7d96d44.png",
+    "file": "fig_14_mc_home_approach_and_landing_guidance.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "170739d12eaaed52bdf05943638e99a55f7bd9e1b73c497f3216950c9c46eec6"
+  },
+  {
+    "number": 15,
+    "title": "FW L1/Eta Guidance Geometry and Profiles",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-e25d3e82-68c5-452a-b526-02f37421216b.png",
+    "file": "fig_15_fw_l1_eta_guidance_geometry_and_profiles.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "e558315ec116ed302e5344b6ba0e6c8c6339a4485fb339d819fcaf1cc2ebfb1e"
+  },
+  {
+    "number": 16,
+    "title": "Mission Phases and Actual Flight Modes",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-3bda46b9-4c93-4aa2-85d1-31584c22accf.png",
+    "file": "fig_16_mission_phases_and_actual_flight_modes.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "3085efa089abcc9ed6ff15a4101400daf14af2c04e5cf16eb7bf3187758f5724"
+  },
+  {
+    "number": 17,
+    "title": "Automatic and Manual Control Authority",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-5284d942-e4bf-43d0-b3d8-29fd0909bd82.png",
+    "file": "fig_17_automatic_and_manual_control_authority.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "3240f65e276ea001841bebd0edb36d3816e3ff01ebef9ee5bbe860278d1639af"
+  },
+  {
+    "number": 18,
+    "title": "ROS2 Nodes, Topics and Services",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-79f81b96-4b71-491b-8e7e-c50ed5194c94.png",
+    "file": "fig_18_ros2_nodes_topics_and_services.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "aafed3f4b3f09f68ff614f15a18f5e3f415e4aae67a16f3f193d64a696a777b4"
+  },
+  {
+    "number": 19,
+    "title": "Telemetry Data Flow and External GMS",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-182965d9-ad65-4993-b677-a2a18ea8e351.png",
+    "file": "fig_19_telemetry_data_flow_and_external_gms.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f90e7ae9b479dc5b82048348a2130676bf206b41f3f6eda3f158873e71f22c11"
+  },
+  {
+    "number": 20,
+    "title": "Gazebo E2E Validation and Evidence",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-e2fd771a-4ba2-499c-acdd-a854d5b981e1.png",
+    "file": "fig_20_gazebo_e2e_validation_and_evidence.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "d120792d0cfe9b1cf39c1b2eb9faf49b2070fb068e13612d390bc64f5882beb4"
+  }
+]

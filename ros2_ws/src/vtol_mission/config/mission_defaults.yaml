@@ -1,0 +1,16 @@
+/**:
+  ros__parameters:
+    mission.auto_start: false
+    stage1.enable_flight_commands: false
+    stage1.enable_live_authority_forwarding: false
+    stage1.enable_mock_io: false
+    authority.reject_during_transition: true
+    telemetry_timeout_s: 0.5
+    command_prepared_timeout_s: 0.5
+    backend_timeout_s: 0.5
+    tick_rate_hz: 20.0
+    takeoff.user_override_enabled: true
+    takeoff.default_altitude_m: 0.0 # 비운용 placeholder: 이륙 준비 허가 아님
+    survey.agl_min_m: 80.0
+    survey.agl_max_m: 120.0
+    survey.altitude_policy: adaptive

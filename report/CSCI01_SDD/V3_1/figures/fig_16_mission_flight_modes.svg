@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1170" viewBox="0 0 1500 1170" role="img"><title>Mission FSM과 실제 Flight Mode 관계</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 16. Mission FSM과 실제 Flight Mode 관계</text>
+<text x="45" y="100" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">상위 임무 단계는 진행 목적, 하위 Flight Mode는 실제 제어기 상태를 나타낸다.</text>
+<rect x="35" y="170" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="200" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">START / 명령 준비</text>
+<rect x="970" y="170" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="200" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">EngineOff → Idle</text>
+<polyline points="825,195 970,195" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,190.0 L970,195 L958.0,200.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,225 825,225" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,230.0 L825,225 L837.0,220.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,240 430,275" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,263.0 L430,275 L425.0,263.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="275" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="305" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MC_TAKEOFF / 방향 정렬</text>
+<rect x="970" y="275" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="305" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MCMode (2)</text>
+<polyline points="825,300 970,300" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,295.0 L970,300 L958.0,305.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,330 825,330" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,335.0 L825,330 L837.0,325.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,345 430,380" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,368.0 L430,380 L425.0,368.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="380" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="410" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">전방 요청 / FW_STABILIZE</text>
+<rect x="970" y="380" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="410" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">FWTransition (3) → FWMode (4)</text>
+<polyline points="825,405 970,405" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,400.0 L970,405 L958.0,410.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,435 825,435" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,440.0 L825,435 L837.0,430.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,450 430,485" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,473.0 L430,485 L425.0,473.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="485" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="515" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">FW_ENTRY / SURVEY / FW_RETURN</text>
+<rect x="970" y="485" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="515" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">FWMode (4)</text>
+<polyline points="825,510 970,510" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,505.0 L970,510 L958.0,515.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,540 825,540" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,545.0 L825,540 L837.0,535.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,555 430,590" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,578.0 L430,590 L425.0,578.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="590" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="620" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">BACK_TRANSITION_PREPARE / 역천이</text>
+<rect x="970" y="590" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="620" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">FWMode (4) → MCTransition (5)</text>
+<polyline points="825,615 970,615" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,610.0 L970,615 L958.0,620.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,645 825,645" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,650.0 L825,645 L837.0,640.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,660 430,695" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,683.0 L430,695 L425.0,683.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="695" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="725" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MC_STABILIZE_AFTER_BACK / MC_HOME_APPROACH</text>
+<rect x="970" y="695" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="725" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MCMode (2)</text>
+<polyline points="825,720 970,720" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,715.0 L970,720 L958.0,725.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,750 825,750" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,755.0 L825,750 L837.0,745.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,765 430,800" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,788.0 L430,800 L425.0,788.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="800" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="830" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MC_LANDING / TOUCHDOWN_CONFIRM</text>
+<rect x="970" y="800" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="830" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MCMode (2)</text>
+<polyline points="825,825 970,825" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,820.0 L970,825 L958.0,830.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,855 825,855" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,860.0 L825,855 L837.0,850.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="430,870 430,905" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M435.0,893.0 L430,905 L425.0,893.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="35" y="905" width="790" height="70" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="430.0" y="935" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">FLIGHT_STOP / ENGINE_STOP / COMPLETE</text>
+<rect x="970" y="905" width="490" height="70" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1215.0" y="935" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MCMode → Idle → EngineOff</text>
+<polyline points="825,930 970,930" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M958.0,925.0 L970,930 L958.0,935.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="970,960 825,960" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M837.0,965.0 L825,960 L837.0,955.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="35" y="1080" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">실선: 단계별 목표·모드 요청 관계 / 점선: 실제 모드 관측 → 다음 임무 단계 진행</text>
+<text x="35" y="1140" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: Supervisor MissionPhase 분기, live_sequence.cpp, main.slx chart_158 / CSC-07 ↔ CSC-03</text>
+</g></svg>

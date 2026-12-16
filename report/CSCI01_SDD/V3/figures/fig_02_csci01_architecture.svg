@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1060" viewBox="0 0 1400 1060" role="img"><title>CSCI-01의 9개 CSC 및 실행환경 구조도</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 2. CSCI-01의 9개 CSC 및 실행환경 구조도</text>
+<rect x="35" y="90" width="1330" height="190" rx="8" fill="#f6fafc" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="116" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">ROS2 경로계획·유도 계층</text>
+<rect x="70" y="155" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="250.0" y="181" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-05 경로 생성·관리</text>
+<text x="250.0" y="207" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">ROI → RoutePoint / Profile</text>
+<rect x="520" y="155" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="181" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-06 유도명령 생성</text>
+<text x="700.0" y="207" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">MC NED/Yaw · FW Va/h/L1/Eta</text>
+<rect x="970" y="155" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1150.0" y="181" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-07 임무 순서·모드 요청</text>
+<text x="1150.0" y="207" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Supervisor / Mission FSM</text>
+<polyline points="430,195 520,195" fill="none" stroke="#34495e" stroke-width="2"/><path d="M509.00,190.00 L520.0,195.0 L509.00,200.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="970,220 880,220" fill="none" stroke="#34495e" stroke-width="2"/><path d="M891.00,225.00 L880.0,220.0 L891.00,215.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="35" y="320" width="1330" height="170" rx="8" fill="#f8f6ed" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="346" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">명령 처리 및 통신 계층 (모델·ROS2 공통 책임)</text>
+<rect x="140" y="380" width="480" height="75" rx="8" fill="#fbf3dc" stroke="#526b84" stroke-width="1.6"/>
+<text x="380.0" y="406" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-08 제어권·명령 해석</text>
+<text x="380.0" y="432" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Source 선택 / 요청 ID / 유효성</text>
+<rect x="780" y="380" width="480" height="75" rx="8" fill="#fbf3dc" stroke="#526b84" stroke-width="1.6"/>
+<text x="1020.0" y="406" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-09 ROS2 통신·Telemetry</text>
+<text x="1020.0" y="432" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Relay / Gateway / Wrapper</text>
+<polyline points="620,420 780,420" fill="none" stroke="#34495e" stroke-width="2"/><path d="M769.00,415.00 L780.0,420.0 L769.00,425.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="700,240 700,300 380,300 380,380" fill="none" stroke="#34495e" stroke-width="2"/><path d="M385.00,369.00 L380.0,380.0 L375.00,369.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="820" y="305" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">raw27: 기체 상태·모드·천이 phase</text>
+<polyline points="1250,380 1380,380 1380,290 1170,290 1170,240" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M1165.00,251.00 L1170.0,240.0 L1175.00,251.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="35" y="540" width="1330" height="270" rx="8" fill="#f4f8f4" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="566" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">MATLAB/Simulink 비행제어 계층</text>
+<rect x="80" y="615" width="350" height="85" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="255.0" y="641" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-01 MC 제어</text>
+<text x="255.0" y="667" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">위치 → 속도 → 자세 → rate</text>
+<rect x="525" y="615" width="350" height="85" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="641" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-02 FW 제어</text>
+<text x="700.0" y="667" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Va·고도·L1 → 추력·자세</text>
+<rect x="970" y="615" width="350" height="85" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="1145.0" y="641" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-03 모드·천이</text>
+<text x="1145.0" y="667" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Guard / phase / 제어 정책</text>
+<rect x="380" y="740" width="650" height="55" rx="8" fill="#dceee2" stroke="#526b84" stroke-width="1.6"/>
+<text x="705.0" y="766" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-04 구동기 Allocation · Mixing · Interface</text>
+<polyline points="1020,455 1020,510 700,510 700,615" fill="none" stroke="#34495e" stroke-width="2"/><path d="M705.00,604.00 L700.0,615.0 L695.00,604.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="360" y="525" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">command10 → 모델 명령 어댑터 → MC/FW Bus</text>
+<polyline points="255,700 255,767 380,767" fill="none" stroke="#34495e" stroke-width="2"/><path d="M369.00,762.00 L380.0,767.0 L369.00,772.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="700,700 700,740" fill="none" stroke="#34495e" stroke-width="2"/><path d="M705.00,729.00 L700.0,740.0 L695.00,729.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1145,700 1145,767 1030,767" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1041.00,772.00 L1030.0,767.0 L1041.00,762.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="380" y="885" width="650" height="70" rx="8" fill="#f0f1f3" stroke="#526b84" stroke-width="1.6"/>
+<text x="705.0" y="911" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Gazebo · 기체 / 센서 / 모터·틸트·제어면</text>
+<text x="705.0" y="937" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">시뮬레이션 실행환경 (CSC 외부)</text>
+<polyline points="700,795 700,885" fill="none" stroke="#34495e" stroke-width="2"/><path d="M705.00,874.00 L700.0,885.0 L695.00,874.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="720" y="850" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">구동기 명령</text>
+<polyline points="380,920 20,920 20,585 255,585 255,615" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M260.00,604.00 L255.0,615.0 L250.00,604.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="20,585 20,415 140,415" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M129.00,410.00 L140.0,415.0 L129.00,420.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="40" y="850" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">센서 → 상태 변환 → 제어기 및 ROS2</text>
+<text x="40" y="990" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">Source Service: request_source → select_source · 실제 모드 완료는 상태 피드백으로 판단</text>
+<text x="35" y="1025" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: main.slx, mission_node.cpp, live_sequence.cpp, command_interface_node.py / CSC-01~09</text>
+<polyline points="700,510 255,510 255,615" fill="none" stroke="#34495e" stroke-width="2"/><path d="M260.00,604.00 L255.0,615.0 L250.00,604.00" fill="none" stroke="#34495e" stroke-width="2"/><polyline points="1020,510 1145,510 1145,615" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1150.00,604.00 L1145.0,615.0 L1140.00,604.00" fill="none" stroke="#34495e" stroke-width="2"/><polyline points="1320,660 1380,660 1380,420 1260,420" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M1271.00,425.00 L1260.0,420.0 L1271.00,415.00" fill="none" stroke="#34495e" stroke-width="2"/></g></svg>

@@ -1,0 +1,298 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="tiltrotor_test">
+    <scene>
+      <sky>
+        <clouds>
+          <speed>
+            12
+          </speed>
+        </clouds>
+      </sky>
+    </scene>
+
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <plugin
+      filename="gz-sim-physics-system"
+      name="gz::sim::systems::Physics">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-user-commands-system"
+      name="gz::sim::systems::UserCommands">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-scene-broadcaster-system"
+      name="gz::sim::systems::SceneBroadcaster">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-imu-system"
+      name="gz::sim::systems::Imu">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-air-pressure-system"
+      name="gz::sim::systems::AirPressure">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-magnetometer-system"
+      name="gz::sim::systems::Magnetometer">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-navsat-system"
+      name="gz::sim::systems::NavSat">
+    </plugin>
+
+    <plugin
+      filename="gz-sim-air-speed-system"
+      name="gz::sim::systems::AirSpeed">
+    </plugin>
+
+    <plugin 
+      filename="gz-sim-particle-emitter-system" 
+      name="gz::sim::systems::ParticleEmitter">
+    </plugin>
+
+    <plugin 
+      filename="gz-sim-thermal-system" 
+      name="gz::sim::systems::Thermal">
+        <temperature>298.15</temperature>
+    </plugin>
+
+    <gui fullscreen="0">
+      <plugin filename="MinimalScene" name="3D View">
+        <clip>
+          <near>0.1</near>
+          <far>5000</far> 
+        </clip>
+        <gz-gui>
+          <title>3D View</title>
+          <property type="bool" key="showTitleBar">false</property>
+          <property type="string" key="state">docked</property>
+        </gz-gui>
+        <engine>ogre2</engine>
+        <scene>
+          <shadows>false</shadows>
+        </scene>
+        <ambient_light>0.4 0.4 0.4</ambient_light>
+        <background_color>0.8 0.8 0.8</background_color>
+        <camera_pose>1400 -1500 700 0 0.27 2.32</camera_pose>
+      </plugin>
+
+      <plugin filename="EntityContextMenuPlugin" name="Entity context menu">
+        <gz-gui><property key="showTitleBar" type="bool">false</property></gz-gui>
+      </plugin>
+      <plugin filename="GzSceneManager" name="Scene Manager">
+        <gz-gui><property key="showTitleBar" type="bool">false</property></gz-gui>
+      </plugin>
+      <plugin filename="InteractiveViewControl" name="Interactive view control">
+        <gz-gui><property key="showTitleBar" type="bool">false</property></gz-gui>
+      </plugin>
+      <plugin filename="CameraTracking" name="Camera Tracking">
+        <gz-gui><property key="showTitleBar" type="bool">false</property></gz-gui>
+      </plugin>
+      
+      <plugin filename="WorldControl" name="World control">
+        <gz-gui>
+          <title>World control</title>
+          <property type="bool" key="showTitleBar">false</property>
+          <property type="bool" key="resizable">false</property>
+          <property type="double" key="height">72</property>
+          <property type="double" key="z">1</property>
+          <property type="string" key="state">floating</property>
+          <anchors target="3D View">
+            <line own="left" target="left"/>
+            <line own="bottom" target="bottom"/>
+          </anchors>
+        </gz-gui>
+        <play_pause>true</play_pause>
+        <step>true</step>
+        <start_paused>true</start_paused>
+      </plugin>
+
+      <plugin filename="WorldStats" name="World stats">
+        <gz-gui>
+          <title>World stats</title>
+          <property type="bool" key="showTitleBar">false</property>
+          <property type="bool" key="resizable">false</property>
+          <property type="double" key="height">110</property>
+          <property type="double" key="width">290</property>
+          <property type="double" key="z">1</property>
+          <property type="string" key="state">floating</property>
+          <anchors target="3D View">
+            <line own="right" target="right"/>
+            <line own="bottom" target="bottom"/>
+          </anchors>
+        </gz-gui>
+        <sim_time>true</sim_time>
+        <real_time>true</real_time>
+        <real_time_factor>true</real_time_factor>
+        <iterations>true</iterations>
+      </plugin>
+
+      <plugin filename="ComponentInspector" name="Component inspector">
+        <gz-gui><property type="string" key="state">docked</property></gz-gui>
+      </plugin>
+      <plugin filename="EntityTree" name="Entity tree">
+        <gz-gui><property type="string" key="state">docked</property></gz-gui>
+      </plugin>
+
+      <plugin filename="ImageDisplay" name="Image Display">
+        <gz-gui>
+          <title>rgb_camera</title>
+          <property key="state" type="string">floating</property>
+        </gz-gui>
+        <topic>rgb_camera</topic>
+      </plugin>
+      <plugin filename="ImageDisplay" name="Image Display">
+        <gz-gui>
+          <title>Thermal camera</title>
+          <property key="state" type="string">floating</property>
+          <property type="double" key="width">350</property>
+          <property type="double" key="height">315</property>
+          <property type="double" key="x">500</property>
+        </gz-gui>
+        <topic>thermal_camera</topic>
+      </plugin>
+    </gui>
+
+    <atmosphere type="adiabatic">
+      <temperature>300</temperature>
+      <temperature_gradient>0.1</temperature_gradient>
+    </atmosphere>
+
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>36.693575</latitude_deg>
+      <longitude_deg>126.580372</longitude_deg>
+      <elevation>0</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+
+    <gravity>0 0 -9.81</gravity>
+
+    <light type="directional" name="my_sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 1000 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!-- <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model> -->
+
+    <include>
+      <uri>models/tiltrotor_freeflight/model.sdf</uri>
+      <pose>800.000000000 800.000000000 43.188901367 0.000000000 0.000000000 0.000000000</pose>
+    </include>
+
+    <include>
+      <uri>Landing_Sign/landing-sign-alpine.sdf</uri>
+      <static>true</static>
+      <pose>800.000000000 800.000000000 43.023901367 0.000000000 0.000000000 0.000000000</pose>
+    </include>
+
+    <include>
+      <uri>fire_box/fire_box.sdf</uri>
+      <static>true</static>
+      <pose>0.000000000 0.000000000 140.797199296 0.000000000 0.000000000 0.000000000</pose>
+    </include>
+
+    <model name="harmonic_heightmap">
+      <static>true</static>
+      <pose>0 0 8 0 0 0</pose>
+      <link name="link">
+
+        <collision name="collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <heightmap>
+              <uri>materials/textures/Heightmap_alpine.png</uri>
+              <size>2000 2000 231.565166585427</size>
+            </heightmap>
+          </geometry>
+        </collision>
+
+        <visual name="visual">
+          <geometry>
+            <heightmap>
+              <use_terrain_paging>true</use_terrain_paging>
+              <texture>
+                <diffuse>materials/textures/Sand_Albedo.png</diffuse>
+                <normal>materials/textures/Sand_Normal.png</normal>
+                <size>10</size>
+              </texture>
+              <texture>
+                <diffuse>materials/textures/Grass_Albedo.png</diffuse>
+                <normal>materials/textures/Grass_Normal.png</normal>
+                <size>10</size>
+              </texture>
+              <texture>
+                <diffuse>materials/textures/Rock_Albedo.png</diffuse>
+                <normal>materials/textures/Rock_Normal.png</normal>
+                <size>120</size>
+              </texture>
+              <blend>
+                <min_height>6</min_height>
+                <fade_dist>6</fade_dist>
+              </blend>
+              <blend>
+                <min_height>7</min_height>
+                <fade_dist>70</fade_dist>
+              </blend>
+              <uri>materials/textures/Heightmap_alpine.png</uri>
+              <size>2000 2000 231.565166585427</size>
+              <pos>0 0 0</pos>
+            </heightmap>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

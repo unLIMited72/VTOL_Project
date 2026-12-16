@@ -1,0 +1,24 @@
+# 이미지–그림 연결
+
+| 그림 | 제작 목적 | 실제 사용한 이미지 | 방식·신규 필요 | 결과 |
+|---|---|---|---|---|
+| 1. 전체 시스템 운용 및 4개 CSCI 책임 구성도 | 네 개 CSCI는 동일한 시스템 계층에서 책임을 분담한다. Mission Computer는 CSCI-01의 자율비행 기능이며 외부 GMS와 구별된다. CSCI-04에는 확인되지 않은 비행명령 연결을 부여하지 않았다. | 없음 | 벡터 도식 | [SVG](figures/fig_01_system_cscis.svg) · 본문 삽입 |
+| 2. CSCI-01의 9개 CSC 및 실행환경 구조도 | CSC는 논리적 책임 단위이며 반드시 독립 프로세스와 일치하지 않는다. 경로와 모드 요청은 ROS2에서 생성하고, 실제 모드 전환과 구동기 출력은 Simulink에서 수행한다. | 없음 | 벡터 도식 | [SVG](figures/fig_02_csci01_architecture.svg) · 본문 삽입 |
+| 3. ROI 계산에서 START와 착륙 완료까지의 시퀀스 | Planner와 Supervisor는 MissionNode가 사용하는 내부 구현체이다. 서비스 응답, 명령 전달 및 raw27의 실제 모드 관측을 분리하여 표시하였다. 착륙 종료에는 사용자 접촉 확인이 포함된다. | 없음 | 벡터 도식 | [SVG](figures/fig_03_mission_sequence.svg) · 본문 삽입 |
+| 4. 외부 센서·구동기·GMS·Payload 연동도 | Gazebo 센서 상태는 Bridge를 거쳐 비행제어와 임무 운용에 사용되며, 구동기 명령은 반대 방향으로 전달된다. GMS와 임무장비에는 각각 정의된 상태 인터페이스를 사용한다. | 없음 | 벡터 도식 | [SVG](figures/fig_04_external_interfaces.svg) · 본문 삽입 |
+| 5. CSCI-01 내부 Topic·Service·Bus 연결도 | command10은 목표와 운용 명령을, raw27은 기체 상태와 실제 모드를 전달한다. Source Service는 별도의 요청·응답 계약이며 MCCommandBus, FWCommandBus 및 ActuatorCommandBus는 모델 내부 신호 계약이다. | 없음 | 벡터 도식 | [SVG](figures/fig_05_topics_services_buses.svg) · 본문 삽입 |
+| 6. MC 위치·속도·자세·각속도 제어 신호 흐름 | 위치·속도·자세·각속도의 계층별 피드백과 목표 신호를 구분하였다. 제어 출력의 제한, Gate 및 Reset은 현행 모델의 역할을 유지하며, 실제 구현 화면은 하단 참고 패널에 수록하였다. | 35_Multicopter_Controller_Overview.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_06_mc_controller.svg) · 본문 삽입 |
+| 7. FW Va·고도·L1 입력에서 추력·자세까지의 구조 | Va 경로는 추력을, 고도와 상승률 경로는 Pitch 목표를, L1/Eta 경로는 Roll 목표를 생성한다. 자세와 각속도 제어의 출력은 Control Allocation 및 모드별 Mixing으로 연결된다. | 27_Fixed_Wing_Controller_Overview.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_07_fw_controller.svg) · 본문 삽입 |
+| 8. 실제 비행모드 Stateflow 전이도 | 상위 여섯 Flight Mode와 천이 내부 Phase는 서로 다른 계층이다. 번호가 붙은 상위 전이 조건은 표 16과 대응하며, 정천이 AbortReturn은 내부 Phase로 구분한다. | 13_VTOL_Flight_Mode_State_Machine.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_08_vtol_stateflow.svg) · 본문 삽입 |
+| 9. MC→FW 정천이 실행 과정 | 전방 요청과 Entry Guard 이후 AccelHold, TiltSweep, Complete 순으로 진행한다. AbortReturn과 AbortComplete는 실제 모델에 존재하는 복귀 분기이며 실제 FWMode 관측 후 ROS2가 다음 단계를 진행한다. | 23_Forward_Transition_State_Machine.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_09_forward_transition.svg) · 본문 삽입 |
+| 10. FW→MC 역천이 및 MC 안정화 과정 | Simulink의 DecelHold, TiltSweep, MotorBlend와 ROS2의 MC 안정화 단계를 구분하였다. 역천이 완료 모드 피드백을 확인한 뒤 Home 접근을 진행한다. | 24_Back_Transition_State_Machine.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_10_back_transition.svg) · 본문 삽입 |
+| 11. Actuator Allocation & Mixing | MC와 FW의 Control Allocation 결과는 모드·천이 정책에 따라 모터 속도, 틸트 및 제어면 명령으로 선택·혼합된다. 모델의 1-based 채널과 Gazebo의 0-based motorNumber를 구분하여 실제 로터 배치를 표시하였다. | 25_VTOL_Actuator_Command_Mixing.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_11_actuator_mixing.svg) · 본문 삽입 |
+| 12. 직사각형 입력과 후보 경로 생성 구조 | 반경 후보 100/95/90/85/81 m별 경로와 진입·복귀 조건을 평가한다. 선택 기준은 평가 가능한 후보의 예상 임무시간이며 전역 최적해 또는 완전 촬영 Coverage를 의미하지 않는다. | 없음 | 벡터 도식 | [SVG](figures/fig_12_path_generation.svg) · 본문 삽입 |
+| 13. RoutePoint·Lane·Segment Cursor와 경로 갱신 | Cursor는 현재 Segment의 통과 조건과 진행 방향을 바탕으로 순차 증가한다. 기체가 다른 평행 Lane에 가까워졌다는 이유만으로 해당 Lane을 임의 선택하지 않는다. | 없음 | 벡터 도식 | [SVG](figures/fig_13_route_cursor.svg) · 본문 삽입 |
+| 14. MC Home 접근 및 복귀 유도 | 식 (23)에 따라 현재 상태에서 수평 목표를 제한된 거리만큼 전진시키고 고도 목표를 함께 갱신한다. 지형 하한과 추종오차 Gate를 적용하며 Home 안정화 후 착륙 및 사용자 접촉 확인으로 이어진다. | 없음 | 벡터 도식 | [SVG](figures/fig_14_mc_home_approach.svg) · 본문 삽입 |
+| 15. FW L1·Eta의 기하와 고도·속도 Profile | Lookahead는 경로를 따라 전방 목표점을 찾는 설정거리이며 실제 L1은 기체와 해당 목표점 사이의 수평거리이다. Eta는 목표 방위와 실제 지상 Course의 차이다. 하단 속도·고도 Profile은 실측 결과가 아닌 형상 설명이다. | 없음 | 벡터 도식 | [SVG](figures/fig_15_l1_guidance.svg) · 본문 삽입 |
+| 16. Mission FSM과 실제 Flight Mode 관계 | 상위 임무 단계는 필요한 목표와 모드를 요청한다. 하위 Flight Mode의 실제 관측 결과가 다음 임무 단계의 진행 조건으로 사용되므로 요청 전송만으로 천이 완료를 선언하지 않는다. | 없음 | 벡터 도식 | [SVG](figures/fig_16_mission_flight_modes.svg) · 본문 삽입 |
+| 17. 자동·수동 제어권 전환 | Joystick과 Mission Computer의 목표는 ControlAuthorityManager의 선택에 따라 제어기로 전달된다. 수동 개입 후 자동 복귀는 RTH 절차로 연결되며 raw27에 없는 active_source 필드를 추가하지 않는다. | 09_Control_Authority_and_Command_Selection.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_17_control_authority.svg) · 본문 삽입 |
+| 18. ROS2 노드·Topic·Service 구성 | Runtime 노드명과 명령·상태 흐름을 표시하였다. MissionNode는 경로계획과 Supervisor를 포함하며 명령 Relay 및 Telemetry Gateway와 역할을 나눈다. Source Service는 Topic과 별도의 요청·응답 경로이다. | 없음 | 벡터 도식 | [SVG](figures/fig_18_ros2_graph.svg) · 본문 삽입 |
+| 19. Telemetry 데이터 흐름 | Mission Computer용 raw27과 GMS용 유효 길이 12의 배열은 각각의 Builder에서 생성된다. Gateway의 GUI 상태 변환과 GMS UDP 직렬화를 서로 다른 데이터 흐름으로 표시하였다. | 17_Ground_Monitoring_Telemetry.png<br>18_Mission_Computer_Telemetry.png | 벡터 + 실제 구현 캡처 | [SVG](figures/fig_19_telemetry_flow.svg) · 본문 삽입 |
+| 20. Gazebo E2E 통합 검증 및 근거 연결 | 기존 로그의 관측 결과(EV-TEST)와 프로젝트 담당자의 최종 완료 확인(EV-OWNER)을 별도로 연결하였다. 이 그림은 검증 구성과 자료의 관계를 나타내며 새로운 시험이나 합성된 Gazebo 시험 화면을 나타내지 않는다. | 없음 | 벡터 도식 | [SVG](figures/fig_20_e2e_evidence.svg) · 본문 삽입 |

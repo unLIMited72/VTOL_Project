@@ -1,0 +1,34 @@
+# --- 실행/빌드 산출물 (./build.sh, ./run.sh 가 다시 생성) ---
+.runtime/
+logs/
+ros2_ws/install/
+ros2_ws/build/
+ros2_ws/log/
+
+# --- MATLAB / Simulink 캐시 ---
+simulink/slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+codegen/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- 에디터 / OS ---
+.obsidian/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*.pid
+
+# --- 대용량 미디어/백업 (외부 저장장치 백업 사용) ---
+*.zip
+*.mp4
+*.gif
+*.jsonl

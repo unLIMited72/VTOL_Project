@@ -1,0 +1,20 @@
+[
+  {
+    "file": "mc_control_architecture.png",
+    "size": [
+      2172,
+      724
+    ],
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-eb08a3db-ad0a-453c-9966-8ba84314da51.png",
+    "sha256": "401aab05cc736fa3c9bf7cc14ceeca6a25a3a55021ee42a985284c8327a268a8"
+  },
+  {
+    "file": "fw_control_architecture.png",
+    "size": [
+      1918,
+      820
+    ],
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-6c5a9847-5bec-4ea9-84d1-cb7540fe0617.png",
+    "sha256": "e5f523b10acef262e1eece93758ea593c12f4c97728e1fba8ff8325449220ed5"
+  }
+]

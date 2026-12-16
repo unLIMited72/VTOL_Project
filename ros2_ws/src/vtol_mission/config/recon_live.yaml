@@ -1,0 +1,44 @@
+# Recon operating profile. No automatic START. APPLY supplies takeoff/route.
+# Request ID 1 is only valid for a fresh Simulink receiver session.
+# Reuse the measured FW settling configuration; timed manual tests disabled.
+/**:
+  ros__parameters:
+    mission.auto_start: false
+    stage1.enable_flight_commands: false
+    stage1.enable_mock_io: false
+    stage1.enable_live_authority_forwarding: true
+    ground_test.enabled: false
+    stage23.execution: live
+    stage23.live.flight_authorized: false
+    stage23.live.corridor_reviewed: false
+    stage23.live.airspeed_timing_reviewed: false
+    stage23.takeoff.user_altitude_m: -1.0
+    stage23.takeoff.default_altitude_m: -1.0
+    stage23.first_request_id: 1
+    stage23.include_stage3: true
+    stage23.fw.airspeed_mps: 20.0
+    stage23.fw.l1_m: 90.0
+    stage23.fw.eta_rad: 0.0
+    stage23.stability.altitude_m: 0.5
+    stage23.stability.horizontal_m: 1.0
+    stage23.stability.vertical_speed_mps: 0.3
+    stage23.stability.horizontal_speed_mps: 0.5
+    stage23.stability.attitude_rad: 0.15
+    stage23.stability.yaw_rad: 0.15
+    stage23.stability.dwell_s: 2.0
+    stage23.stability.airspeed_mps: 1.0
+    stage23.timeout.request_s: 4.0
+    stage23.timeout.stabilize_s: 120.0
+    stage23.timeout.transition_s: 30.0
+    stage23.timeout.command_s: 0.4
+    stage23.max_sample_gap_s: 0.3
+    interface_profile: raw27_service
+    stage23.live.auto_acquire: true
+    recon.enabled: true
+    stage23.operator_handover_test: false
+    stage23.guidance.enabled: false
+    stage23.test.fw_manual_duration_s: 0.0
+    stage23.forward_settle.dwell_s: 4.0
+    stage23.forward_settle.rate_rad_s: 0.035
+    stage23.forward_settle.yaw_rad: 0.035
+    stage23.forward_settle.vertical_speed_mps: 0.1

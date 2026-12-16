@@ -1,0 +1,39 @@
+﻿CSC,CSU,title,design_id,status,source,model_paths,existing_picture_numbers,figure
+CSC-01,CSU-01-01,MC 위치 목표 및 위치 제어,D-VTOL-MC-001,원안 유지,simulink/main.slx,main/Multicopter Controller/Position Controller for Multicopter,43,입력 위치 제한과 속도 목표
+CSC-01,CSU-01-02,MC 속도·추력·자세 목표 생성,D-VTOL-MC-002,원안 유지,simulink/main.slx,main/Multicopter Controller/Velocity Controller for Multicopter; main/Multicopter Controller/Acceleration to Thrust & Attitude; main/Multicopter Controller/Acceleration to Thrust & Attitude/Thrust Saturation & Priority,"42,40,41",속도 PID에서 추력·자세까지 2개 패널
+CSC-01,CSU-01-03,MC 쿼터니언 자세 제어,D-VTOL-MC-003,원안 유지,simulink/main.slx,main/Multicopter Controller/Attitude Controller for Multicopter/Attitude Quaternion Controller,39,Quaternion 오차→각속도 목표
+CSC-01,CSU-01-04,MC 각속도 제어,D-VTOL-MC-004,원안 유지,simulink/main.slx,main/Multicopter Controller/Attitude Controller for Multicopter,38,Rate PID·포화·모멘트 출력
+CSC-02,CSU-02-01,FW 대기속도 제어,D-VTOL-FW-001,원안 유지,simulink/main.slx,main/Fixed Wing Controller/Airspeed Controller for Fixed Wing,29,Va 오차→PI→추력
+CSC-02,CSU-02-02,FW 고도·상승률 제어,D-VTOL-FW-002,원안 유지,simulink/main.slx,main/Fixed Wing Controller/Attitude Setpoint Generator for Fixed Wing,31,고도→상승률→pitch 부분을 확대
+CSC-02,CSU-02-03,FW L1 롤 목표 생성,D-VTOL-FW-003,원안 유지,simulink/main.slx,main/Fixed Wing Controller/Attitude Setpoint Generator for Fixed Wing,31,L1·Eta→roll 부분을 확대; CSU-02-02와 같은 화면의 다른 책임
+CSC-02,CSU-02-04,FW 자세·각속도 및 협조선회 제어,D-VTOL-FW-004,원안 유지,simulink/main.slx,main/Fixed Wing Controller/Attitude Controller for Fixed Wing; main/Fixed Wing Controller/Attitude Controller for Fixed Wing/Attitude Controller,"30,32",자세·rate·협조선회 구조
+CSC-03,CSU-03-01,VTOL 비행모드 관리,D-VTOL-TRN-001,원안 유지,simulink/main.slx,main/VTOL Flight Mode Manager,13,Stateflow 전체 상태·전이 조건
+CSC-03,CSU-03-02,전방 천이 관리,D-VTOL-TRN-002,원안 유지,simulink/main.slx,main/Transition Manager/Forward Transition Manager; main/Transition Manager/Forward Transition Condition Monitor,"23,20",전방 Stateflow + 완료·abort 조건
+CSC-03,CSU-03-03,역방향 천이 관리,D-VTOL-TRN-003,원안 유지,simulink/main.slx,main/Transition Manager/Back Transition Manager; main/Transition Manager/Back Transition Condition Monitor,"24,22",역방향 Stateflow + 완료 조건
+CSC-03,CSU-03-04,천이 출력 정책 및 제어기 활성·초기화,D-VTOL-TRN-004,원안 유지,simulink/main.slx,main/Transition Manager; main/Control Flags Manager; main/Transition Manager/Transition Enable & Abort Monitor,"19,14,21",정책 생성 + enable/reset 연결
+CSC-04,CSU-04-01,MC 구동기 할당,D-VTOL-ACT-001,원안 유지,simulink/main.slx,main/Multicopter Controller/Control Allocation for Multicopter; main/Multicopter Controller/Control Allocation for Multicopter/Subsystem,"36,37",모멘트·추력→4모터
+CSC-04,CSU-04-02,FW 구동기 할당,D-VTOL-ACT-002,원안 유지,simulink/main.slx,main/Fixed Wing Controller/Control Allocation for Fixed Wing,28,모멘트·추력→조종면·전방모터
+CSC-04,CSU-04-03,VTOL 구동기 혼합,D-VTOL-ACT-003,원안 유지,simulink/main.slx,main/VTOL Actuator Mixer,25,MC/FW 출력 선택·혼합·틸트
+CSC-04,CSU-04-04,구동기 명령 ROS2 출력,D-VTOL-ACT-004,원안 유지,simulink/main.slx,main/VTOL Actuator Interface,26,ActuatorCommandBus→ROS publisher
+CSC-05,CSU-05-01,스캔 경로 및 선회 연결 생성,D-VTOL-PATH-001,원안 유지,ros2_ws/src/vtol_mission/src/core/coverage.cpp,,,ROI→lane→선회 연결 흐름도와 경로 평면도
+CSC-05,CSU-05-02,후보 경로 평가·선정 및 계획 고정,D-VTOL-PATH-002,원안 유지,ros2_ws/src/vtol_mission/src/core/recon_config.cpp,,,후보 생성→제약 검사→시간 비교→snapshot 흐름도
+CSC-05,CSU-05-03,고도 프로파일 및 복귀 연결 경로 생성,D-VTOL-PATH-003,원안 유지,ros2_ws/src/vtol_mission/src/core/recon.cpp,,,지형 고도 envelope 및 현재 자세에서 복귀 경로 연결도
+CSC-05,CSU-05-04,기하학적 촬영 커버리지 평가,D-VTOL-PATH-004,원안 유지,ros2_ws/src/vtol_mission/src/core/coverage.cpp,,,Footprint 투영→가시성→cell 합집합→coverage 흐름도; 기본 비활성 표시
+CSC-06,CSU-06-01,지리 좌표 및 지형 데이터 처리,D-VTOL-GUID-001,원안 유지,ros2_ws/src/vtol_mission/src/core/terrain.cpp,,,LLA/World/NED 관계 및 TerrainGrid 보간도
+CSC-06,CSU-06-02,경로 진행 추적 및 L1 유도량 생성,D-VTOL-GUID-002,원안 유지,ros2_ws/src/vtol_mission/src/core/coverage.cpp,,,현재 위치 투영→segment cursor→lookahead→L1/Eta 기하도
+CSC-06,CSU-06-03,MC Home 접근 목표 생성,D-VTOL-GUID-003,원안 유지,ros2_ws/src/vtol_mission/src/core/supervisor_recon.cpp,,,현재 hold→지형 floor→Home 접근 목표 흐름도
+CSC-06,CSU-06-04,FW 고도·속도 목표 생성,D-VTOL-GUID-004,원안 유지,ros2_ws/src/vtol_mission/src/core/supervisor_recon.cpp; ros2_ws/src/vtol_mission/src/core/recon.cpp,,,profile preview→고도/속도 선택→slew 흐름도
+CSC-07,CSU-07-01,임무 시작 준비 및 주기 실행,D-VTOL-MSN-001,원안 유지,ros2_ws/src/vtol_mission/src/ros/live_sequence.cpp,,,START→prepare→source 응답→주기 명령 시퀀스
+CSC-07,CSU-07-02,이륙·천이·착륙 임무 단계 관리,D-VTOL-MSN-002,원안 유지,ros2_ws/src/vtol_mission/src/core/supervisor_flight.cpp,,,임무 FSM; Simulink 실제 모드 피드백을 별도 레인에 표시
+CSC-07,CSU-07-03,스캔·복귀·착륙 접근 단계 관리,D-VTOL-MSN-003,원안 유지,ros2_ws/src/vtol_mission/src/core/supervisor_recon.cpp; ros2_ws/src/vtol_mission/src/core/supervisor_flight.cpp,,,SCAN→RETURN→MC 접근 상태도; 착륙 상세는 CSU-07-02 참조
+CSC-07,CSU-07-04,수동 개입·복귀 재진입 및 실패 처리,D-VTOL-MSN-004,원안 유지,ros2_ws/src/vtol_mission/src/core/supervisor_recon.cpp,,,수동 pause·진행 보존·RTH·실패 hold 분기도
+CSC-08,CSU-08-01,자동·수동 제어권 및 수동 명령 생성,D-VTOL-AUTH-001,원안 유지,simulink/main.slx,main/VTOL Command Source Manager; main/VTOL Command Source Manager/Manual Controller; main/VTOL Command Source Manager/Control Source Response Handler,"9,10,12",제어권 선택·잠금 + 수동 목표 생성
+CSC-08,CSU-08-02,임무 명령 검증·해석 및 모드 요청 처리,D-VTOL-AUTH-002,원안 유지,simulink/main.slx,main/VTOL Command Source Manager/Mission Computer Command Interface,11,command10→검증→ID/freshness→모드 요청
+CSC-08,CSU-08-03,MC/FW 목표 버스 변환,D-VTOL-AUTH-003,원안 유지,simulink/main.slx,main/VTOL Command Source Manager/Mission Computer Command Interface,11,검증된 명령→MCCommandBus/FWCommandBus
+CSC-09,CSU-09-01,Mission ROS2 입출력 및 서비스 연계,D-VTOL-COMM-001,원안 유지,ros2_ws/src/vtol_mission/src/ros/mission_node.cpp; ros2_ws/src/vtol_mission/src/ros/recon_interface.cpp,,,MissionNode 중심 Topic/Service 연결도; 내부 알고리즘은 노드로 그리지 않음
+CSC-09,CSU-09-02,임무 명령 중계 및 프로토콜 검증,D-VTOL-COMM-002,원안 유지,ros2_ws/src/vtol_mission_interface/vtol_mission_interface/command_interface_node.py; ros2_ws/src/vtol_mission_interface/vtol_mission_interface/command_protocol.py,,,command_input→validate_command→command 흐름도
+CSC-09,CSU-09-03,텔레메트리 수신·검증 및 운용 상태 변환,D-VTOL-COMM-003,원안 유지,ros2_ws/src/vtol_mission_interface/vtol_mission_interface/telemetry_gateway_node.py,,,raw27→decode/freshness→상태 Topic 흐름도
+CSC-09,CSU-09-04,실행 프로세스 기동·상태·종료 관리,D-VTOL-COMM-004,원안 유지,scripts/manager.py,,,의존 순서 기동→소유 PID 기록→상태 확인→소유 프로세스 종료
+CSC-09,CSU-09-05,센서 수신·좌표 변환 및 상태 구성,D-VTOL-COMM-005,추가 제안,simulink/main.slx,main/Estimator; main/Estimator/Odometry_State_Conversion; main/Estimator/IMU; main/Estimator/Magnetometer; main/Estimator/Air_Data_Sensor; main/Estimator/Tilt_&_Surface_Angle_Sensor; main/Estimator/Navigation_Satellite,"2,3,4,5,6,7,8",Estimator 전체 + ENU/NED·IMU·대기속도 세부 패널; EKF 구현으로 표기하지 않음
+CSC-09,CSU-09-06,모델 텔레메트리 생성·송신,D-VTOL-COMM-006,추가 제안,simulink/main.slx,main/Vehicle State & Telemetry Interface,"16,17,18",기체 상태→mission raw27 / GMS / payload 분기; CSU-09-03 수신 처리와 분리
+CSC-09,CSU-09-07,시뮬레이터·외부 GMS 전송 어댑터,D-VTOL-COMM-007,추가 제안,ros2_ws/src/vtol_airspeed_bridge/src/vtol_airspeed_bridge.cpp; ros2_ws/src/vtol_airspeed_bridge/src/vtol_motor_cmd_bridge.cpp; ros2_ws/src/tiltrotor_telemetry_receiver/tiltrotor_telemetry_receiver/telemetry_udp_bridge_node.py; config/tiltrotor_e2e_bridges.yaml,,,Gazebo↔ROS2 센서·구동기와 GMS UDP 송신을 구분한 배치·데이터 흐름도

@@ -1,0 +1,127 @@
+[
+  {
+    "category": "문장 교열",
+    "before": "CSC-03은 상위 6 상태`VTOL Flight Mode Manager`와 하위`Transition Manager`이다. Guard 생성, phase chart, 정책 생성, reset 관리가 협력한다. ROS2의 REQUEST_FW/MC는 VTOLModeCommandBus로 변환될 뿐 완료 flag를 직접 설정하지 않는다. 관련 요구 R-VTOL-SFR-008~010 이다.",
+    "after": "CSC-03은 상위 6개 상태를 갖는 `VTOL Flight Mode Manager`와 하위 `Transition Manager`로 구성된다. Guard 생성, 내부 Phase 전이, 정책 생성 및 Reset 관리가 협력한다. ROS2의 REQUEST_FW/MC는 VTOLModeCommandBus로 변환되며 천이 완료 플래그를 직접 설정하지 않는다. 관련 요구사항은 R-VTOL-SFR-008~010이다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "ForwardTransitionEntryGuard는 수직 속도·roll·pitch·양 틸트의평균/차이및확인 시간을 사용한다. 저장 기준은|Vz|≤0.4m/s, roll/pitch15°, tilt 평균 8°, 차이 5°, 확인 0.25s 이다. 비교 연산의경계는 함수 코드를 우선한다. 정천이 AccelHold의 tilt 목표 20°, sweep 준비 Va 최소 14m/s, tilt 오차 4°/차이 6°, 하강 2/상승 3m/s, 고도 손실 6m, 확인 0.5s를 사용한다.",
+    "after": "ForwardTransitionEntryGuard는 수직속도, Roll·Pitch, 양쪽 틸트의 평균·차이 및 조건 유지 시간을 사용한다. 저장 기준값은 |Vz|≤0.4 m/s, Roll·Pitch 15°, 틸트 평균 8°, 틸트 차이 5° 및 확인 시간 0.25 s이다. 비교 연산의 경계는 해당 함수에 따른다. 정천이 AccelHold의 틸트 목표는 20°이다. Sweep 준비에는 Va 최소 14 m/s, 틸트 오차 4°·차이 6°, 하강 2 m/s·상승 3 m/s, 고도 손실 6 m 및 확인 시간 0.5 s 조건을 사용한다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "TiltSweep 목표 90°, slew 상승 0.15rad/s 이며완료는 tilt 최소 88°, 차이 8°, Va 최소 15m/s와 hold0.5s 조건을 사용한다. 모델의 정천이 완료와 ROS2 FW_STABILIZE 완료는 별개이다. 계획 예약 450m와 runout200m는 Guard 조건을 대체하지 않는다.",
+    "after": "TiltSweep의 틸트 목표는 90°이며 상승 방향 변화율은 0.15 rad/s이다. 완료 조건에는 틸트 최소 88°, 양쪽 틸트 차이 8°, Va 최소 15 m/s 및 조건 유지 시간 0.5 s를 사용한다. 모델의 정천이 완료와 ROS2의 FW_STABILIZE 완료는 구별한다. 경로계획의 천이 예약 거리 450 m와 Runout 200 m는 Guard 조건을 대체하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "BackTransitionEntryGuard는 Va 최소 18m/s,|Vz|≤0.5m/s, roll8°, yawrate5°/s, tilt 최소 88°/차이 10°, 확인 0.3s 조건을 사용한다. 따라서선회 16m/s 상태에서 즉시역천이를 요청하지않고복귀말단직선에서 20m/s 로회복한다.",
+    "after": "BackTransitionEntryGuard는 Va 최소 18 m/s, |Vz|≤0.5 m/s, Roll 8°, Yaw Rate 5°/s, 틸트 최소 88°·차이 10° 및 확인 시간 0.3 s 조건을 사용한다. 따라서 선회 속도 16 m/s에서 곧바로 역천이를 요청하지 않고 복귀 말단 직선에서 목표 Va를 20 m/s로 회복한다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "Idle 진입 Guard는 틸트 MC 정합, 정지속도 0.2m/s 및 0.5s 확인을 사용한다. EngineStart 에는 system_ready 와상충 engine_stop 부재, FlightStart 에는 mc_idle_entry_ready 및 stop 명령부재가필요하다. 모델 pending은 5 초, ROS 요청 timeout은 별도 4 초설정이다. Source 승인 service 가성공해도 ModeGuard 가 false 이면기체모드는 전환되지않는다.",
+    "after": "Idle 진입 Guard는 MC 틸트 정합, 정지속도 0.2 m/s 및 확인 시간 0.5 s를 사용한다. Engine Start에는 system_ready와 상충하는 Engine Stop 명령의 부재가 필요하다. Flight Start에는 mc_idle_entry_ready와 Stop 명령의 부재가 필요하다. 모델의 Pending 제한은 5 s이며 ROS2 요청 Timeout 4 s와 별도로 관리한다. Source Service가 성공하더라도 Mode Guard가 false이면 실제 비행모드는 전환되지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "Transition Tilt/Airspeed/Surface/Controller/MotorPolicy와 ControlFlagsManager 가출력 선택을 담당한다. MC/FW 제어기를 새로생성하거나한번에전체교체하지 않는다. 전방은 앞모터 MC/FW 혼합과뒤모터 fade, 역방향은 phase 별 FW 추력해제와 MC 혼합으로 연결한다. enable/reset은 적분기누적과목표초기화에도영향을 주므로출력모터가동만으로 제어기상태를 추정하지 않는다.",
+    "after": "Transition의 Tilt/Airspeed/Surface/Controller/Motor Policy와 ControlFlagsManager가 제어출력 선택을 담당한다. 전방 천이에서는 전방 모터의 MC/FW 출력을 혼합하고 후방 모터 출력을 점차 줄인다. 역천이에서는 Phase별 FW 추력 해제와 MC 출력 혼합을 수행한다. Enable/Reset은 적분 상태와 목표 초기화에도 작용하므로 모터 작동 여부만으로 제어기 내부 상태를 판단하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "전방 abort 검출은 하강 4m/s, 상승 6m/s, roll45°, pitch50°, tilt 차 17°및 tilt 범위−10~105°등과 0.1s 확인조건을 사용한다. abort 후틸트 MC 복귀조건을 확인하여 MCMode 로돌아간다. 역방향의별도 abortchart는 확인되지 않았다. ROS2timeout은 임무실패처리이며실제 modelphase를 자동으로 강제완료시키지않는다.",
+    "after": "전방 Abort 검출에는 하강 4 m/s, 상승 6 m/s, Roll 45°, Pitch 50°, 틸트 차이 17°, 틸트 범위 −10~105° 등의 기준과 확인 시간 0.1 s를 사용한다. Abort 이후 MC 틸트 복귀 조건을 확인하여 MCMode로 돌아간다. 역천이에는 별도의 Abort Chart를 정의하지 않는다. ROS2 Timeout은 임무 실패 처리이며 모델 내부 Phase를 강제로 완료시키지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "CSC-04는 MC/FWcontrol allocation, VTOL Actuator Mixer, VTOL Actuator Interface 이다. 정책결정은 CSC-03, 실제 후단출력혼합은 CSC-04 로구분한다. 모터는 4 개, 앞쪽 index1/3(모델 1-based), 뒤쪽 2/4 이다. 틸트각은 Front-Right/Front-Left2 개이다.",
+    "after": "CSC-04는 MC/FW Control Allocation, VTOL Actuator Mixer 및 VTOL Actuator Interface로 구성된다. CSC-03이 모드·천이 정책을 결정하고 CSC-04가 후단 구동기 출력을 혼합한다. 모터는 4개이며 모델의 1-based Index에서 1·3번은 전방, 2·4번은 후방이다. 틸트 출력은 Front-Right와 Front-Left의 2개 채널이다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "MCallocator는 총추력 Tcol과 roll/pitch/yaw 모멘트에비대칭전후 arm과 thrust_alpha를 사용한다. 단순대칭 quad mixer 계수를 임의대입하지 않는다.",
+    "after": "MC Control Allocation은 총 추력 Tcol과 Roll·Pitch·Yaw 모멘트에 전·후방의 비대칭 Arm 길이 및 thrust_alpha를 적용한다. 따라서 식 (12)의 배분계수를 단순 대칭 Quad Mixer 계수로 대체하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "TiltCommandMixer는 TiltPolicy.candidate_rad 를[FR, FL]동일값으로 확장한다. phase 판정은 upstreampolicy 이며이함수는 모드를 재판정하지 않는다. rate limit은 정천이±0.15, 역천이±0.3rad/s 정책이다. 실제 joint 순서와메시지배열순서는 Actuator Interface 및 bridge 에서 다시확인해야 한다.",
+    "after": "TiltCommandMixer는 TiltPolicy.candidate_rad를 [FR, FL]의 동일한 목표값으로 확장한다. Phase는 상위 정책에서 결정하며 이 함수가 모드를 다시 판정하지 않는다. 틸트 변화율 제한은 정천이 ±0.15 rad/s, 역천이 ±0.3 rad/s이다. Joint 순서와 메시지 배열 순서는 Actuator Interface 및 Bridge의 연결을 따른다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "입력모터 속도[rad/s]와무차원 policyweight, 출력최종 속도[rad/s]이다. 목적은 전환시출력연속혼합이며 chart_401 근거다. **추력이아닌 각속도 공간의선형혼합**이다. FWMode는 앞 FW 출력·뒤 0 으로 명시한다. MCspool은 Idle thrust[1.28,1.23,1.28,1.23]N 과상승/하강 2 초설정을 사용한다. 혼합 weight 합이항상 1 인지모든 phase 에대해가정하지 않는다.",
+    "after": "식 (14)의 입력은 모터 각속도[rad/s]와 무차원 정책 가중치이며 출력은 혼합된 모터 각속도[rad/s]이다. chart_401에 구현된 혼합은 추력이 아닌 각속도 공간의 선형 혼합이다. FWMode에서는 전방 FW 출력을 선택하고 후방 출력은 0으로 설정한다. MC Spool은 Idle 추력 [1.28, 1.23, 1.28, 1.23] N과 상승·하강 각각 2 s 설정을 사용한다. 모든 Phase에서 혼합 가중치의 합이 항상 1이라고 가정하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "입력은 GUI2 꼭짓점으로 생성한 4 개 rectanglecorner, 관측 Home/원점, terrainprofile, 기본 missionconfig 이다. 최종 GUI 에서는 사용자에게이득이나속도·반경파라미터를 직접받지않고영역·계산·시작·수동·RTH를 제공한다. 기본파일의 Worldpolygon 은±800 으로**1.6×1.6km**이며 terrain 전체 2×2km 와혼동하지 않는다. 실제 APPLY 경로의 polygon_wgs84와 World 변환이필요하므로 JSON 파일만직접함수에넣는 임의실행절차를 가정하지 않는다.",
+    "after": "경로계획 입력은 GUI에서 지정한 두 꼭짓점으로 구성한 직사각형의 네 모서리, 관측된 Home·원점, 지형 Profile 및 기본 임무 설정이다. 최종 GUI는 영역 지정·경로 계산·시작·수동비행·RTH를 제공하며 이득·속도·반경을 직접 입력받지 않는다. 기본 파일의 World 영역은 ±800 m, 즉 1.6×1.6 km이며 전체 지형 2×2 km와 구별한다. APPLY 경로에는 polygon_wgs84와 World 변환이 필요하므로 JSON을 함수에 직접 전달하는 절차와 실제 운용 경로를 혼동하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "Float64MultiArray의 variablelength는 받은 길이 검사후고정 Bus 로복사된다. 모델 Telemetrybuilder 의내부 data128 과실제 raw27 전송유효길이는 구분한다. 길이 128 전체를 현재 Mission 패킷으로 기술하지 않는다. raw27tilt는 입력명 deg 와달리 jointpositionrad 이며 Gateway 에서 degrees 변환한다. source 값은 전송되지않는다.",
+    "after": "수신한 Float64MultiArray는 유효 길이를 검사한 뒤 모델의 고정 Bus로 변환한다. Telemetry Builder 내부의 data128 버퍼와 실제 raw27 전송 길이 27을 구분한다. raw27의 틸트 입력은 일부 신호명에 deg가 포함되어 있으나 실제 Joint 위치 단위는 rad이며 Gateway에서 deg로 변환한다. Source 값은 raw27에 포함되지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "Python/C++는 0-based, MATLAB은 1-based 이다. 아래 index는 0-based 이며 각 원소는 Float64 8byte, 유효 data payload는 80byte 이다. DDS envelope 나 MultiArrayLayout의 메타데이터 byte는 별도 이다. 좌표/속도 범위의 임무 feasibility와 Relay의 형식 검증을 구분한다.",
+    "after": "Python/C++는 0-based, MATLAB은 1-based Index를 사용한다. 표 31의 Index는 0-based이며 각 원소는 Float64 8 byte, 유효 데이터는 총 80 byte이다. DDS Envelope와 MultiArrayLayout 메타데이터의 크기는 별도이다. 경로의 실행 가능성 검사와 Relay의 메시지 형식 검증은 서로 다른 처리이다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "다음 27 개 원소의 유효 payload는 216byte 이다. builder 내부 임시 data128을 wire 길이로 보지 않는다. source/ack/request ID는 이 배열에 존재하지 않는다. 기체 mode와 forward/back phase는 각각 별도 정수 열거값이다.",
+    "after": "표 32의 27개 원소는 총 216 byte의 유효 데이터를 구성한다. Builder 내부의 임시 data128을 전송 길이로 해석하지 않는다. Source, ACK 및 Request ID는 이 배열에 없으며 실제 비행모드와 전·역천이 Phase는 각각의 정수 열거값으로 전달한다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "`telemetry_udp_bridge_node.py`는 `/tiltrotor/telemetry_to_gms` 배열의최소 12 필드를 읽어 compactJSON UTF-8 UDP 로내보낸다. raw27 과다른 입력이다. JSON은 simtime, drone_id, lla, relative_altitude, va, heading, battery(soc, voltage), vehicle_status를 갖는다. relative_altitude는 입력 index4 부호를 반전한다. arm_flags와 flight_enable을 읽지만 이 payload 에독립필드로포함하지 않는다. 출력은 20Hz 설정으로 마지막 payload를 재전송하므로 freshness 전달·수신측 stale 판정은 별도 확인항목이다.",
+    "after": "`telemetry_udp_bridge_node.py`는 `/tiltrotor/telemetry_to_gms` 배열에서 최소 12개 필드를 읽고 Compact JSON을 UTF-8 UDP로 전송한다. 입력은 raw27과 별도의 배열이다. JSON에는 simtime, drone_id, lla, relative_altitude, va, heading, battery(soc, voltage) 및 vehicle_status가 포함된다. relative_altitude는 입력 Index 4의 부호를 반전한다. arm_flags와 flight_enable을 읽지만 독립적인 JSON 필드로 전송하지 않는다. 설정된 20 Hz 송신은 마지막 데이터를 재전송하므로 송신 주기를 새로운 측정값의 갱신 주기로 해석하지 않는다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "최종 mission.json 의설정값은 아래표와같다. 이표는 사용자에게고급파라미터입력을 요구하는 UI 설계가아니라배포기본값의형상기록이다. World/NED 원점과 Home은 실행시관측값으로 정합해야 한다.",
+    "after": "표 33은 최종 mission.json의 기본 설정을 기록한다. 사용자에게 고급 파라미터 입력을 요구하는 UI가 아니라 배포 설정의 형상 자료이다. World/NED 원점과 Home은 실행 시 관측값에 맞춰 정합한다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "함수는 실제 이름과입출력을 기록한다. 모델함수의 chart 번호는 ZIP 내부식별자이다. 아래표는 CSC 공통상세설계의함수설명표를 보완하며 독립실행파일을 새로가정하지 않는다. C++공유 구현의예외는 호출자가 catch 하여 준비거부/실패이유로전달한다.",
+    "after": "표 35·36은 실제 함수명과 입출력을 기록한다. 모델 함수의 Chart 번호는 SLX의 ZIP 내부 식별자이다. 표는 CSC별 상세설계를 보완하며 독립 실행파일을 추가로 가정하지 않는다. C++ 공통 구현에서 발생한 예외는 호출자가 처리하여 준비 거부 또는 실패 사유로 전달한다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "모델의각제어수식은 5 장의함수/시스템경로와 MODEL_READONLY_ANALYSIS.md의 SID 및 Line 으로 연결한다. SLDD 값은 최종 데이터사전에서 추출한저장값이다. Source 코드에는 있으나기본실행에사용되지않는 contour/ContinueScan/diagnostic16/테스트 sequence는 활성운용과별도 로구분하였다. CSCI/CSC/CSU를 파일명으로 착각하여 새모듈을 만들지않는다.",
+    "after": "모델의 제어 수식은 제5장의 함수·시스템 경로와 모델 분석자료의 SID·Line에 연결한다. SLDD 값은 최종 데이터 사전의 저장값이다. 소스에 남아 있으나 기본 운용에 사용하지 않는 Contour, Continue Scan, diagnostic16 및 시험 Sequence는 활성 운용과 구분한다. CSCI/CSC/CSU는 논리적 기능 분류이며 별도의 파일이나 실행 모듈과 일대일 대응하지 않을 수 있다."
+  },
+  {
+    "category": "문장 교열",
+    "before": "기존 SOURCE_INVENTORY.md와 MODEL_READONLY_ANALYSIS.md는 파일 형상 및 모델·데이터 사전의 읽기 전용 분석 근거이다. V2의 EVIDENCE_MATRIX_V3.md는 이 구현 근거와 담당자 확인 결과를 구분하여 연결한다.",
+    "after": "[소스 인벤토리](../SOURCE_INVENTORY.md)와 [읽기 전용 모델 분석](../MODEL_READONLY_ANALYSIS.md)은 파일 형상 및 모델·데이터 사전의 분석 근거이다. [V3 근거 연결표](../V3/EVIDENCE_MATRIX_V3.md)는 구현 근거와 담당자 확인 결과를 구분하여 연결한다."
+  },
+  {
+    "category": "중복 설명 통합",
+    "before": "그림 1의 설계 의미는 다음과 같다. 네 개 CSCI는 동일한 시스템 계층에서 책임을 분담한다. Mission Computer는 CSCI-01의 자율비행 기능이며 외부 GMS와 구별된다. CSCI-04에는 확인되지 않은 비행명령 연결을 부여하지 않았다.\n\n그림 1은 CSCI별 책임과 실제 상태 전달 경계를 나타낸다. Mission Computer는 CSCI-01 내부이며 외부 GMS와 구분한다.",
+    "after": "그림 1은 동일 계층의 네 CSCI가 분담하는 책임과 실제 상태 전달 경계를 나타낸다. Mission Computer는 CSCI-01 내부의 자율비행 기능이며 외부 GMS와 구별된다. CSCI-04에는 확인되지 않은 직접 비행명령 연결을 추가하지 않았다."
+  },
+  {
+    "category": "중복 설명 통합",
+    "before": "그림 2의 설계 의미는 다음과 같다. CSC는 논리적 책임 단위이며 반드시 독립 프로세스와 일치하지 않는다. 경로와 모드 요청은 ROS2에서 생성하고, 실제 모드 전환과 구동기 출력은 Simulink에서 수행한다.\n\n그림 2의 CSC는 논리적인 책임 분류이다. 하나의 MissionNode·Supervisor 또는 Simulink 모델이 여러 CSC의 기능을 함께 구현한다. command10과 raw27은 별도 방향의 인터페이스이며 Source Service는 명령 배열과 구분한다.",
+    "after": "그림 2는 9개 CSC의 논리적 책임과 실행환경을 나타낸다. 하나의 MissionNode·Supervisor 또는 Simulink 모델이 여러 CSC 기능을 구현할 수 있다. ROS2는 경로와 모드 요청을 생성하고 Simulink는 실제 모드 전환과 구동기 출력을 수행한다. command10과 raw27은 방향이 다른 인터페이스이며 Source Service는 별도의 요청·응답 계약이다."
+  },
+  {
+    "category": "중복 설명 통합",
+    "before": "그림 7의 설계 의미는 다음과 같다. Va 경로는 추력을, 고도와 상승률 경로는 Pitch 목표를, L1/Eta 경로는 Roll 목표를 생성한다. 자세와 각속도 제어의 출력은 Control Allocation 및 모드별 Mixing으로 연결된다.\n\n그림 7은 Va 기반 추력, 고도 기반 pitch 및 L1/Eta 기반 roll 경로를 분리한다. 횡유도에는 지상속도 Vg를 사용하고 coordinated-turn 참조에는 대기속도 Va를 사용한다.",
+    "after": "그림 7은 Va 기반 추력, 고도·상승률 기반 Pitch 목표 및 L1/Eta 기반 Roll 목표의 경로를 구분한다. 횡유도는 지상속도 Vg를, Coordinated-turn 참조는 대기속도 Va를 사용한다. 자세·각속도 제어 출력은 Control Allocation과 모드별 Mixing으로 전달된다."
+  },
+  {
+    "category": "중복 설명 통합",
+    "before": "그림 8의 설계 의미는 다음과 같다. 상위 여섯 Flight Mode와 천이 내부 Phase는 서로 다른 계층이다. 번호가 붙은 상위 전이 조건은 표 16과 대응하며, 정천이 AbortReturn은 내부 Phase로 구분한다.\n\n그림 8의 번호는 화살표와 아래 전이 조건을 연결하는 도식 내 표식이다. 기본 모드와 천이 내부 Phase를 구분하며, ROS2의 요청 수신만으로 모드 완료를 판단하지 않는다.",
+    "after": "그림 8은 상위 여섯 Flight Mode와 내부 Transition Phase를 구분한다. 도식 내 번호는 화살표와 전이 조건을 연결하며 표 16과 대응한다. AbortReturn은 정천이 내부 Phase이다. ROS2 요청 수신이나 서비스 응답만으로 실제 모드 전환 완료를 판단하지 않는다."
+  },
+  {
+    "category": "중복 설명 통합",
+    "before": "그림 12의 설계 의미는 다음과 같다. 반경 후보 100/95/90/85/81 m별 경로와 진입·복귀 조건을 평가한다. 선택 기준은 평가 가능한 후보의 예상 임무시간이며 전역 최적해 또는 완전 촬영 Coverage를 의미하지 않는다.\n\n그림 12는 현행 직사각형 후보 평가를 나타낸다. R=81m는 자동 후보의 최소값이며 80m 고정이 아니다. Scan 구간은 ROI 안쪽의 반원으로 연결하되 진입·복귀 경로는 별도로 생성한다.",
+    "after": "그림 12는 반경 후보 100/95/90/85/81 m와 진입·복귀 조건을 평가하여 가능한 후보 중 예상 임무시간이 가장 짧은 경로를 선택하는 구조이다. 후보의 최소 반경은 81 m이며 80 m 고정값이 아니다. Scan Lane은 ROI 안쪽 U-turn으로 연결하고 진입·복귀 경로는 별도로 생성한다. 전역 최적해나 완전 촬영 Coverage를 보장하는 절차로 해석하지 않는다."
+  }
+]

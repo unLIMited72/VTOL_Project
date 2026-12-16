@@ -1,0 +1,38 @@
+{
+  "profile": "alpine",
+  "objects": {
+    "aircraft_spawn": [
+      800,
+      800,
+      43.1889013671875,
+      0,
+      0,
+      0
+    ],
+    "landing_pad": [
+      800,
+      800,
+      43.0239013671875,
+      0,
+      0,
+      0
+    ],
+    "fire": [
+      0,
+      0,
+      140.79719929638674,
+      0,
+      0,
+      0
+    ]
+  },
+  "home_terrain_z_m": 42.9989013671875,
+  "fire_terrain_range_m": [
+    99.39718118798828,
+    125.04719929638672
+  ],
+  "fire_bottom_z_m": 125.79719929638674,
+  "fire_clearance_above_max_terrain_m": 0.75,
+  "spawn_clearance_note": "Base collision bottom is origin-0.105m. Spawn origin=terrain+0.19m gives0.01m above pad visual top and0.035m above collision top. Observe settled NED origin after restart.",
+  "live_validation": "NOT_RUN"
+}

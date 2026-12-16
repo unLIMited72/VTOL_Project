@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940" role="img"><title>FW Va·고도·L1 입력에서 추력·자세까지의 구조</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 7. FW Va·고도·L1 입력에서 추력·자세까지의 구조</text>
+<rect x="35" y="130" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="170.0" y="156" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">목표 Va / 실제 Va</text>
+<rect x="365" y="130" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="545.0" y="156" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Airspeed PI</text>
+<text x="545.0" y="182" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">가속도 제한 → m·a + T_ff</text>
+<polyline points="305,172 365,172" fill="none" stroke="#34495e" stroke-width="2"/><path d="M354.00,167.00 L365.0,172.0 L354.00,177.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="35" y="310" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="170.0" y="336" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">목표 h / h = −D</text>
+<rect x="365" y="310" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="545.0" y="336" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Altitude Controller</text>
+<text x="545.0" y="362" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">목표 rate limit → 상승률 목표</text>
+<polyline points="305,352 365,352" fill="none" stroke="#34495e" stroke-width="2"/><path d="M354.00,347.00 L365.0,352.0 L354.00,357.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="35" y="490" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="170.0" y="516" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">L1 / Eta / 실제 Vg</text>
+<rect x="365" y="490" width="360" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="545.0" y="516" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">L1 Roll SP Generator</text>
+<text x="545.0" y="542" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">횡가속도 → roll → slew</text>
+<polyline points="305,532 365,532" fill="none" stroke="#34495e" stroke-width="2"/><path d="M354.00,527.00 L365.0,532.0 L354.00,537.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="800" y="310" width="420" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1010.0" y="336" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Climb Rate PI + asin feedforward</text>
+<text x="1010.0" y="362" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">w = −V_D, Va → pitch 목표</text>
+<polyline points="725,352 800,352" fill="none" stroke="#34495e" stroke-width="2"/><path d="M789.00,347.00 L800.0,352.0 L789.00,357.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="800" y="490" width="420" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1010.0" y="516" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Attitude / Rate Controller</text>
+<text x="1010.0" y="542" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">roll·pitch → body rate → 모멘트</text>
+<polyline points="725,532 800,532" fill="none" stroke="#34495e" stroke-width="2"/><path d="M789.00,527.00 L800.0,532.0 L789.00,537.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1010,395 1010,490" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1015.00,479.00 L1010.0,490.0 L1005.00,479.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="800" y="660" width="420" height="85" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="1010.0" y="686" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Control Allocation → VTOL Mixing</text>
+<text x="1010.0" y="712" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">전방 모터 / 제어면 / 천이 정책</text>
+<polyline points="1010,575 1010,660" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1015.00,649.00 L1010.0,660.0 L1005.00,649.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="725,172 1300,172 1300,702 1220,702" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1231.00,707.00 L1220.0,702.0 L1231.00,697.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="1080" y="150" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">body X 추력 T_x</text>
+<rect x="35" y="660" width="690" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="380.0" y="686" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Coordinated Turn: 측정 roll·pitch 및 Va</text>
+<text x="380.0" y="712" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">K_ct · g · sin(roll) · cos(pitch) / max(Va, Va_min)</text>
+<polyline points="725,700 765,700 765,555 800,555" fill="none" stroke="#34495e" stroke-width="2"/><path d="M789.00,550.00 L800.0,555.0 L789.00,560.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="555" y="640" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">yaw rate 참조</text>
+<text x="35" y="810" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">피드백: Va → 속도 PI · 위치/수직속도 → 종방향 · Vg → L1 · 자세/rate → 내부 제어</text>
+<text x="35" y="850" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">각 PI/PID는 param.sldd의 이득·적분 제한·포화·enable/reset 구조를 사용한다.</text>
+<text x="35" y="905" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: main.slx system_1474/1512/1618/1624, chart_236/246 / CSU-02-01~04 및 CSC-04</text>
+</g></svg>

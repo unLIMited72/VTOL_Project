@@ -1,0 +1,18 @@
+[
+  {
+    "file": "forward_transition_vertical.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "a3bc676a17e3efa9b3e1be8d6470edceb6b5fc4494e2b77e9a960c7cb6219b42"
+  },
+  {
+    "file": "back_transition_vertical.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "87b60cefa504920ee7b9bb81f758456dcc428d15b820326626b118904021bf5f"
+  }
+]

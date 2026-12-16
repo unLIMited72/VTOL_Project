@@ -1,0 +1,73 @@
+{
+  "names": {
+    "1": "system_cscis",
+    "2": "csci01_architecture",
+    "3": "mission_sequence",
+    "4": "external_interfaces",
+    "5": "topics_services_buses",
+    "6": "mc_controller",
+    "7": "fw_controller",
+    "8": "vtol_stateflow",
+    "9": "forward_transition",
+    "10": "back_transition",
+    "11": "actuator_mixing",
+    "12": "path_generation",
+    "13": "route_cursor",
+    "14": "mc_home_approach",
+    "15": "l1_guidance",
+    "16": "mission_flight_modes",
+    "17": "control_authority",
+    "18": "ros2_graph",
+    "19": "telemetry_flow",
+    "20": "e2e_evidence"
+  },
+  "titles": {
+    "1": "전체 시스템 운용 및 4개 CSCI 책임 구성도",
+    "2": "CSCI-01의 9개 CSC 및 실행환경 구조도",
+    "3": "ROI 계산에서 START와 착륙 완료까지의 시퀀스",
+    "4": "외부 센서·구동기·GMS·Payload 연동도",
+    "5": "CSCI-01 내부 Topic·Service·Bus 연결도",
+    "6": "MC 위치·속도·자세·각속도 제어 신호 흐름",
+    "7": "FW Va·고도·L1 입력에서 추력·자세까지의 구조",
+    "8": "실제 비행모드 Stateflow 전이도",
+    "9": "MC→FW 정천이 실행 과정",
+    "10": "FW→MC 역천이 및 MC 안정화 과정",
+    "11": "Actuator Allocation & Mixing",
+    "12": "직사각형 입력과 후보 경로 생성 구조",
+    "13": "RoutePoint·Lane·Segment Cursor와 경로 갱신",
+    "14": "MC Home 접근 및 복귀 유도",
+    "15": "FW L1·Eta의 기하와 고도·속도 Profile",
+    "16": "Mission FSM과 실제 Flight Mode 관계",
+    "17": "자동·수동 제어권 전환",
+    "18": "ROS2 노드·Topic·Service 구성",
+    "19": "Telemetry 데이터 흐름",
+    "20": "Gazebo E2E 통합 검증 및 근거 연결"
+  },
+  "image_usage": {
+    "6": [
+      35
+    ],
+    "7": [
+      27
+    ],
+    "8": [
+      13
+    ],
+    "9": [
+      23
+    ],
+    "10": [
+      24
+    ],
+    "11": [
+      25
+    ],
+    "17": [
+      9
+    ],
+    "19": [
+      17,
+      18
+    ]
+  }
+}

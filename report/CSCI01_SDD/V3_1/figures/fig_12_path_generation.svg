@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040" role="img"><title>직사각형 입력과 후보 경로 생성 구조</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 12. 직사각형 입력과 후보 경로 생성 구조</text>
+<rect x="40" y="110" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="136" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">직사각형 ROI 입력 / EngineOff Home 관측</text>
+<polyline points="415,185 415,225" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,214.00 L415.0,225.0 L410.00,214.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="225" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="251" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">World·NED 좌표 변환 / 영역·지형 조건 검사</text>
+<polyline points="415,300 415,340" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,329.00 L415.0,340.0 L410.00,329.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="340" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="366" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">반경 후보 100 / 95 / 90 / 85 / 81 m</text>
+<polyline points="415,415 415,455" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,444.00 L415.0,455.0 L410.00,444.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="455" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="481" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">평행 Lane 생성 / 간격 2R / 내부 단일 U-turn</text>
+<polyline points="415,530 415,570" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,559.00 L415.0,570.0 L410.00,559.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="570" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="596" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">진입·복귀 연결 + 고도·속도 Profile 생성</text>
+<polyline points="415,645 415,685" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,674.00 L415.0,685.0 L410.00,674.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="685" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="711" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">가능 후보의 예상 임무시간 J 비교</text>
+<polyline points="415,760 415,800" fill="none" stroke="#34495e" stroke-width="2"/><path d="M420.00,789.00 L415.0,800.0 L410.00,789.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="40" y="800" width="750" height="75" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="415.0" y="826" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="middle">평가 후보 중 최소 시간 선택 / 계획 Snapshot 저장</text>
+<rect x="850" y="110" width="500" height="150" rx="8" fill="#f6f1e6" stroke="#526b84" stroke-width="1.6"/>
+<text x="1100.0" y="136" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">후보 평가 범위</text>
+<text x="1100.0" y="162" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">5 반경 × 3 진입 × 3 복귀</text>
+<text x="1100.0" y="188" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">추가 방향·Lane 순서 비교</text>
+<text x="1100.0" y="214" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">전역 최적·100% Coverage 보장 아님</text>
+<text x="850" y="310" font-size="21" font-weight="bold" fill="#172b4d" text-anchor="start">Scan ROI 내부 배치 개념</text>
+<rect x="860" y="340" width="470" height="340" fill="#f9fafb" stroke="#526b84" stroke-dasharray="8 4"/>
+<path d="M 940 400 L 1220 400 A 50 50 0 0 1 1220 500 L 940 500 A 50 50 0 0 0 940 600 L 1220 600" fill="none" stroke="#25738c" stroke-width="3"/>
+<text x="960" y="375" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">직선 20 m/s</text>
+<text x="1120" y="650" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">선회 16 m/s</text>
+<text x="850" y="740" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">ROI 경계에서 여유 및 반경만큼 후퇴</text>
+<text x="850" y="765" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">Lane 간격: 200 / 190 / 180 / 170 / 162 m</text>
+<text x="850" y="790" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">진입·복귀는 Scan ROI 밖을 사용할 수 있음</text>
+<text x="40" y="960" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="start">지형 floor + FW 상승·하강 가능 거리 + MC 접근시간을 함께 평가한다.</text>
+<text x="35" y="1005" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: coverage.cpp, recon_config.cpp, recon.cpp, config/mission.json / CSC-05, 식 (15)~(20)</text>
+</g></svg>

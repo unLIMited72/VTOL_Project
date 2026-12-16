@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="870" viewBox="0 0 1400 870" role="img"><title>MC 위치·속도·자세·각속도 제어 신호 흐름</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 6. MC 위치·속도·자세·각속도 제어 신호 흐름</text>
+<rect x="35" y="140" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="182.5" y="166" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Position Setpoint</text>
+<text x="182.5" y="192" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">NED 위치 / 절대 Yaw</text>
+<rect x="380" y="140" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="527.5" y="166" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Position Controller</text>
+<text x="527.5" y="192" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">목표 rate limit → 위치 P</text>
+<text x="527.5" y="218" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">속도 FF 및 norm 제한</text>
+<rect x="725" y="140" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="872.5" y="166" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Velocity Controller</text>
+<text x="872.5" y="192" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">속도 PID · 포화 residual</text>
+<text x="872.5" y="218" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">MC / XY / Z gate</text>
+<rect x="1070" y="140" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1217.5" y="166" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Acceleration →</text>
+<text x="1217.5" y="192" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Thrust &amp; Attitude</text>
+<text x="1217.5" y="218" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">TiltLimit / Z 우선 포화</text>
+<polyline points="330,200 380,200" fill="none" stroke="#34495e" stroke-width="2"/><path d="M369.00,195.00 L380.0,200.0 L369.00,205.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="675,200 725,200" fill="none" stroke="#34495e" stroke-width="2"/><path d="M714.00,195.00 L725.0,200.0 L714.00,205.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1020,200 1070,200" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1059.00,195.00 L1070.0,200.0 L1059.00,205.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="1070" y="430" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1217.5" y="456" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Quaternion Attitude</text>
+<text x="1217.5" y="482" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">canon(q⁻¹ ⊗ q_sp)</text>
+<text x="1217.5" y="508" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">각속도 목표 제한</text>
+<rect x="725" y="430" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="872.5" y="456" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Rate Controller</text>
+<text x="872.5" y="482" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">측정 rate의 PID</text>
+<text x="872.5" y="508" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">모멘트 포화 / AW</text>
+<rect x="380" y="430" width="295" height="120" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="527.5" y="456" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">Control Allocation</text>
+<text x="527.5" y="482" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">총 추력·모멘트 → 모터</text>
+<text x="527.5" y="508" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSC-04</text>
+<polyline points="1217,260 1217,430" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1222.00,419.00 L1217.0,430.0 L1212.00,419.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1070,490 1020,490" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1031.00,495.00 L1020.0,490.0 L1031.00,485.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="725,490 675,490" fill="none" stroke="#34495e" stroke-width="2"/><path d="M686.00,495.00 L675.0,490.0 L686.00,485.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1070,300 527,300 527,430" fill="none" stroke="#34495e" stroke-width="2"/><path d="M532.00,419.00 L527.0,430.0 L522.00,419.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="1217,260 1217,300 1070,300" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="650" y="325" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">추력 분기 → allocation</text>
+<rect x="35" y="430" width="295" height="120" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="182.5" y="456" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">VTOL Actuator Mixer</text>
+<text x="182.5" y="482" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">모드·천이 정책 적용</text>
+<text x="182.5" y="508" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">모터·틸트 출력</text>
+<polyline points="380,490 330,490" fill="none" stroke="#34495e" stroke-width="2"/><path d="M341.00,495.00 L330.0,490.0 L341.00,485.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="35" y="655" width="1330" height="95" rx="8" fill="#f3f4f6" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="681" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">EstimatedStatesBus: 위치 p / 속도 v / 자세 q / 각속도 ω</text>
+<text x="700.0" y="707" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">점선은 각 제어계층의 상태 피드백 · 실선은 목표/출력 전달</text>
+<polyline points="527,655 527,260" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M522.00,271.00 L527.0,260.0 L532.00,271.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="535" y="600" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">위치</text>
+<polyline points="872,655 872,260" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M867.00,271.00 L872.0,260.0 L877.00,271.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="880" y="600" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">속도</text>
+<polyline points="1300,655 1300,550" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M1295.00,561.00 L1300.0,550.0 L1305.00,561.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="1308" y="600" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">자세</text>
+<polyline points="900,655 900,550" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M895.00,561.00 L900.0,550.0 L905.00,561.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="908" y="600" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">각속도</text>
+<text x="35" y="100" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="start">MCCommandBus → CSC-01 · 모드 enable/reset은 ControllerFlags에서 전달</text>
+<text x="35" y="795" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">PID: P + 적분 상태 − 측정 미분 항 · 별도 FF / enable / reset / anti-windup 유지</text>
+<text x="35" y="835" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: main.slx system_188/276/387/389/486/497/651, chart_60/76/84/106/121 / CSU-01-01~04</text>
+</g></svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1180" viewBox="0 0 1500 1180" role="img"><title>CSCI-01 내부 Topic·Service·Bus 연결도</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 5. CSCI-01 내부 Topic·Service·Bus 연결도</text>
+<text x="40" y="95" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">실선: Topic / 점선: Service / 녹색: 모델 Bus</text>
+<rect x="40" y="150" width="380" height="95" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="230.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionNode / Supervisor</text>
+<text x="230.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSC-06·07·09</text>
+<rect x="550" y="150" width="360" height="95" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="730.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Command Interface</text>
+<text x="730.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Relay · CSC-09</text>
+<rect x="1050" y="150" width="410" height="95" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1255.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionCommandDecoder</text>
+<text x="1255.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">모델 명령 처리 · CSC-08</text>
+<polyline points="420,195 550,195" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M538.0,190.0 L550,195 L538.0,200.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="910,195 1050,195" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1038.0,190.0 L1050,195 L1038.0,200.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="290" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">Topic: /tiltrotor/mission/command_input → Relay → /tiltrotor/mission/command</text>
+<text x="40" y="325" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">command10: [ID, op, N, E, D, yaw, Va, h, L1, Eta] · Float64MultiArray</text>
+<rect x="1050" y="390" width="410" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1255.0" y="420" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionSetpointAdapter</text>
+<text x="1255.0" y="449" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MCCommandBus / FWCommandBus</text>
+<polyline points="1255,245 1255,390" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1260.0,378.0 L1255,390 L1250.0,378.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="570" y="390" width="350" height="100" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="745.0" y="420" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MC / FW Controller</text>
+<text x="745.0" y="449" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSC-01 / CSC-02</text>
+<polyline points="1050,440 920,440" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<path d="M932.0,445.0 L920,440 L932.0,435.0" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<rect x="40" y="390" width="390" height="100" rx="7" fill="#f8f1df" stroke="#526b84" stroke-width="1.8"/>
+<text x="235.0" y="420" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">ControlAuthorityManager</text>
+<text x="235.0" y="449" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSC-08 / 모델의 source 선택</text>
+<polyline points="230,245 230,390" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M235.0,378.0 L230,390 L225.0,378.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="550" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">Service: request_source (MissionNode Wrapper) → select_source (Simulink)</text>
+<text x="40" y="585" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">전체 접두사 /tiltrotor/control/ · SetBool: false=Manual / true=Mission</text>
+<rect x="570" y="650" width="350" height="100" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="745.0" y="680" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Allocation / Mixer</text>
+<text x="745.0" y="709" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSC-04</text>
+<polyline points="745,490 745,650" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<path d="M750.0,638.0 L745,650 L740.0,638.0" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<rect x="1050" y="650" width="410" height="100" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="1255.0" y="680" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Actuator Interface</text>
+<text x="1255.0" y="709" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">ActuatorCommandBus</text>
+<polyline points="920,700 1050,700" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<path d="M1038.0,695.0 L1050,700 L1038.0,705.0" fill="none" stroke="#27764c" stroke-width="2.2"/>
+<rect x="40" y="800" width="390" height="110" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="235.0" y="830" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionNode / Gateway</text>
+<text x="235.0" y="859" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSC-07·09</text>
+<text x="235.0" y="888" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">기체 상태·모드 수신</text>
+<rect x="1030" y="900" width="430" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1245.0" y="930" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionComputerTelemetryBuilder</text>
+<text x="1245.0" y="959" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">raw27 생성 · CSC-09</text>
+<polyline points="1030,950 230,950 230,910" fill="none" stroke="#7d568b" stroke-width="2.2"/>
+<path d="M225.0,922.0 L230,910 L235.0,922.0" fill="none" stroke="#7d568b" stroke-width="2.2"/>
+<text x="460" y="925" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">/tiltrotor/telemetry_to_missionComputer</text>
+<text x="40" y="1050" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">Mode Request → CSC-03 Guard·모드 관리 → 제어기 / Mixer 정책</text>
+<text x="40" y="1079" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">Service 성공과 raw27의 실제 모드 피드백은 서로 다른 확인이다.</text>
+<text x="35" y="1150" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: mission_node.cpp, command_protocol.py, main.slx chart_597/626/648/477 및 Bus 정의</text>
+</g></svg>

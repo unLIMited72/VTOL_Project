@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="1080" viewBox="0 0 1500 1080" role="img"><title>Gazebo E2E 통합 검증 및 근거 연결</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 20. Gazebo E2E 통합 검증 및 근거 연결</text>
+<rect x="40" y="150" width="410" height="110" rx="7" fill="#f0f1f3" stroke="#526b84" stroke-width="1.8"/>
+<text x="245.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Gazebo 실행환경</text>
+<text x="245.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">기체 / 지형 / 센서·구동기</text>
+<rect x="545" y="150" width="410" height="110" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="750.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Simulink Controller</text>
+<text x="750.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MC/FW / 천이 / Mixer</text>
+<rect x="1050" y="150" width="410" height="110" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="1255.0" y="180" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">ROS2 Mission Computer</text>
+<text x="1255.0" y="209" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">경로 / 유도 / 임무 순서</text>
+<polyline points="450,185 545,185" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M533.0,180.0 L545,185 L533.0,190.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="545,235 450,235" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M462.0,240.0 L450,235 L462.0,230.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="955,185 1050,185" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1038.0,180.0 L1050,185 L1038.0,190.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="1050,235 955,235" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M967.0,240.0 L955,235 L967.0,230.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="330" font-size="24" font-weight="normal" text-anchor="start" fill="#172b4d">시나리오: 자동 E2E / 비행 중 RTH / 수동 개입 후 자동 RTH</text>
+<rect x="40" y="440" width="680" height="220" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="380.0" y="470" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">EV-TEST · 기존 수행 시점의 기록</text>
+<text x="380.0" y="498" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">001: rectangle E2E → COMPLETE / mode 0</text>
+<text x="380.0" y="526" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">002: 자동 RTH → COMPLETE / mode 0</text>
+<text x="380.0" y="554" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">003: 수동 RTH 기록의 마지막 상태</text>
+<text x="380.0" y="582" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">MC_HOME_APPROACH / mode 2</text>
+<rect x="800" y="440" width="660" height="220" rx="7" fill="#f8f1df" stroke="#526b84" stroke-width="1.8"/>
+<text x="1130.0" y="470" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">EV-OWNER · 프로젝트 담당자 확인</text>
+<text x="1130.0" y="498" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">003: 최종 Gazebo E2E 완료</text>
+<text x="1130.0" y="526" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">004: 자동·수동 제어권 완료</text>
+<text x="1130.0" y="554" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">005: 수동 후 자동 RTH 완료</text>
+<text x="1130.0" y="582" font-size="21" font-weight="normal" text-anchor="middle" fill="#172b4d">014: 기능적 운용 동등성 수용</text>
+<rect x="300" y="800" width="900" height="105" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="750.0" y="830" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">설계·요구사항 추적</text>
+<text x="750.0" y="859" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">구현 파일 ↔ 35개 설계식별자 ↔ 29개 요구사항</text>
+<polyline points="380,660 380,800" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M385.0,788.0 L380,800 L375.0,788.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="1130,660 1130,800" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1135.0,788.0 L1130,800 L1125.0,788.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="970" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">기존 로그를 변경하거나 새 시험을 수행하지 않았다. 실제 Gazebo 시험 스크린샷을 생성한 그림이 아니다.</text>
+<text x="35" y="1050" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: EV-TEST-001~004 원기록, EV-OWNER-003/004/005/014 / 표 25·26·37</text>
+</g></svg>

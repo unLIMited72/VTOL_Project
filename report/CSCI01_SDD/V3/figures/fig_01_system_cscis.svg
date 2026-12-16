@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="940" viewBox="0 0 1500 940" role="img"><title>전체 시스템 운용 및 4개 CSCI 책임 구성도</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 1. 전체 시스템 운용 및 4개 CSCI 책임 구성도</text>
+<rect x="470" y="100" width="560" height="80" rx="7" fill="#e8edf3" stroke="#526b84" stroke-width="1.8"/>
+<text x="750.0" y="130" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">산불 대응 VTOL 무인항공기 통합 시스템</text>
+<text x="750.0" y="159" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">4개 CSCI: 동일 계층의 책임 분류</text>
+<rect x="25" y="270" width="325" height="125" rx="7" fill="#e4f0fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="187.5" y="300" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSCI-01</text>
+<text x="187.5" y="329" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">비행제어·자율비행</text>
+<text x="187.5" y="358" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Mission Computer</text>
+<polyline points="750,180 750,220 187,220 187,270" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="400" y="270" width="325" height="125" rx="7" fill="#e8f4ec" stroke="#526b84" stroke-width="1.8"/>
+<text x="562.5" y="300" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSCI-02</text>
+<text x="562.5" y="329" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">임무장비 제어</text>
+<text x="562.5" y="358" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">짐벌·카메라</text>
+<polyline points="750,180 750,220 562,220 562,270" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="775" y="270" width="325" height="125" rx="7" fill="#f5efdf" stroke="#526b84" stroke-width="1.8"/>
+<text x="937.5" y="300" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSCI-03</text>
+<text x="937.5" y="329" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">지상 모니터링</text>
+<text x="937.5" y="358" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">GMS</text>
+<polyline points="750,180 750,220 937,220 937,270" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<rect x="1150" y="270" width="325" height="125" rx="7" fill="#f3eef8" stroke="#526b84" stroke-width="1.8"/>
+<text x="1312.5" y="300" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">CSCI-04</text>
+<text x="1312.5" y="329" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">화재확산 예측</text>
+<text x="1312.5" y="358" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">강화학습 기반 모델</text>
+<polyline points="750,180 750,220 1312,220 1312,270" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="450" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">위 연결선: 구성 소속 / 아래 화살표: 실제 운용 데이터 흐름</text>
+<rect x="25" y="540" width="325" height="110" rx="7" fill="#f0f1f3" stroke="#526b84" stroke-width="1.8"/>
+<text x="187.5" y="570" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">기체·Gazebo</text>
+<text x="187.5" y="599" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">센서 / 구동기</text>
+<text x="187.5" y="628" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">시뮬레이션 환경</text>
+<polyline points="90,395 90,540" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M95.0,528.0 L90,540 L85.0,528.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="30" y="510" font-size="19" font-weight="normal" text-anchor="start" fill="#172b4d">제어출력</text>
+<polyline points="275,540 275,395" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M270.0,407.0 L275,395 L280.0,407.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="280" y="510" font-size="19" font-weight="normal" text-anchor="start" fill="#172b4d">상태</text>
+<polyline points="350,350 400,350" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M388.0,345.0 L400,350 L388.0,355.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="350" y="330" font-size="17" font-weight="normal" text-anchor="start" fill="#172b4d">상태</text>
+<polyline points="350,385 370,385 370,700 935,700 935,395" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M930.0,407.0 L935,395 L940.0,407.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="470" y="680" font-size="23" font-weight="normal" text-anchor="start" fill="#172b4d">Telemetry → UDP → GMS</text>
+<text x="1150" y="475" font-size="19" font-weight="normal" text-anchor="start" fill="#172b4d">직접 비행명령 연결 없음</text>
+<text x="1150" y="501" font-size="19" font-weight="normal" text-anchor="start" fill="#172b4d">상세 내용: CSCI-04 문서</text>
+<text x="40" y="780" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">test_gcs의 임무 입력 어댑터: CSCI-01 책임 / 모니터링 화면: 별도 논리 역할</text>
+<text x="40" y="809" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">하나의 실행 프로그램에 기능이 함께 있어도 Mission Computer와 GMS는 구분한다.</text>
+<text x="35" y="910" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: scripts/manager.py, mission_node.cpp, telemetry_udp_bridge_node.py / CSCI 책임 경계</text>
+</g></svg>

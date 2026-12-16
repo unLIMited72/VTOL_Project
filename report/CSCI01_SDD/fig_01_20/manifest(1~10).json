@@ -1,0 +1,92 @@
+[
+  {
+    "number": 1,
+    "title": "System Overview and CSCI Responsibilities",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-f7ac578c-16a4-453b-9104-5d563dd9b537.png",
+    "file": "fig_01_system_overview_and_csci_responsibilities.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "2765e857ebc52e8827a7e7a69e1f731b906c79bee09e9fad94e5b432ebf44412"
+  },
+  {
+    "number": 2,
+    "title": "CSCI-01 Software Architecture",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-69e86b20-b049-4496-adda-e6613e4c85b0.png",
+    "file": "fig_02_csci_01_software_architecture.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "1c5db0f94b04147d7defda041aafc1cb9bb62b248e52a815ec687053f2396017"
+  },
+  {
+    "number": 3,
+    "title": "Mission Execution from ROI to Landing",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-922c814c-d498-4db6-8be4-2c51e1d68ed0.png",
+    "file": "fig_03_mission_execution_from_roi_to_landing.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f2b6bf051eabc7c7e749a29fdb37de8321f94bad1a56ef13418d7c9978bd303b"
+  },
+  {
+    "number": 4,
+    "title": "External Sensor and Actuator Interfaces",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-d2318843-2e6a-4510-bbb0-b800ed1f6ea3.png",
+    "file": "fig_04_external_sensor_and_actuator_interfaces.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "a74382a720822b6516ad600f854ed3eee0e1d04231eb6c169434bd7b04927668"
+  },
+  {
+    "number": 5,
+    "title": "Internal Topics, Services and Simulink Buses",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-b494dc1a-23f7-4a79-b87f-9bda2166319d.png",
+    "file": "fig_05_internal_topics_services_and_simulink_buses.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "4987d796973f21ef797de8ddda97bdd3f0afba91d38e01c150f6280f476e0c37"
+  },
+  {
+    "number": 6,
+    "title": "MC Cascaded Flight Control",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-3c9450a5-c287-44e2-8781-6c114722dd64.png",
+    "file": "fig_06_mc_cascaded_flight_control.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "0959a149bb727233a7432a33bb0067529b464b2de3736fea7a324260a2e5385f"
+  },
+  {
+    "number": 7,
+    "title": "FW Airspeed, Altitude and L1 Control",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-f8bc039c-39c3-456a-bf6c-6538d2d0b29f.png",
+    "file": "fig_07_fw_airspeed_altitude_and_l1_control.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "58779e95426045bdc698b2a15f20b2e55cbae4b8c29e7bd2daa5789708c5b8f5"
+  },
+  {
+    "number": 8,
+    "title": "VTOL Flight Mode Stateflow",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-87c3b19f-f504-48ee-807f-2cceb8397fa6.png",
+    "file": "fig_08_vtol_flight_mode_stateflow.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f4443c8e0bcb9d6d898131cc8978702b8abdc7bacec69b8ebbeb53206cd8646a"
+  },
+  {
+    "number": 9,
+    "title": "MC to FW Forward Transition",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-db135f07-6d8d-4fe1-92ac-f58adcc7405a.png",
+    "file": "fig_09_mc_to_fw_forward_transition.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "61fa3984603c5c4dd049459f8bf48ba2015a69cc41d62a2d9dad2a9a1c2a9653"
+  },
+  {
+    "number": 10,
+    "title": "FW to MC Back Transition and Stabilization",
+    "source": "/home/lab/.codex/generated_images/01a195fc-9a0d-73c2-a046-2b544b9ec35a/exec-9927c538-0a07-44b6-8ac8-0214b9dcb9fa.png",
+    "file": "fig_10_fw_to_mc_back_transition_and_stabilization.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f8a34c64bc53934a1548c4fafe033194d438dd58ed5284252a7cb92f5d2cab34"
+  }
+]

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img"><title>전체 시스템 운용 및 4개 CSCI 책임 구성도</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 1. 전체 시스템 운용 및 4개 CSCI 책임 구성도</text>
+<rect x="450" y="90" width="500" height="80" rx="8" fill="#e8edf3" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="116" font-size="21" font-weight="normal" fill="#172b4d" text-anchor="middle">산불 대응 VTOL 무인항공기 통합 시스템</text>
+<text x="700.0" y="144" font-size="21" font-weight="normal" fill="#172b4d" text-anchor="middle">운용 책임의 논리적 분류</text>
+<rect x="35" y="230" width="390" height="110" rx="8" fill="#e4f0fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="230.0" y="256" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSCI-01 · 비행제어 및 자율비행</text>
+<text x="230.0" y="282" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">MC/FW 제어 · ROS2 Mission Computer</text>
+<text x="230.0" y="308" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">자동·수동 운용</text>
+<rect x="505" y="230" width="390" height="110" rx="8" fill="#e8f4ec" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="256" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSCI-02 · 임무장비 제어</text>
+<text x="700.0" y="282" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">짐벌 · 카메라 · Payload</text>
+<rect x="975" y="230" width="390" height="110" rx="8" fill="#f5efdf" stroke="#526b84" stroke-width="1.6"/>
+<text x="1170.0" y="256" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSCI-03 · 지상 모니터링</text>
+<text x="1170.0" y="282" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">비행상태·임무정보·영상 표시</text>
+<polyline points="700,170 700,195 230,195 230,230" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="700,170 700,195 700,195 700,230" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="700,170 700,195 1170,195 1170,230" fill="none" stroke="#34495e" stroke-width="2"/>
+<rect x="480" y="590" width="440" height="100" rx="8" fill="#f3eef8" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="616" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSCI-04 · 화재확산 예측</text>
+<text x="700.0" y="642" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">강화학습 기반 모델</text>
+<text x="700.0" y="668" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">상세 내용은 별도 CSCI 문서</text>
+<text x="480" y="730" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="start">책임 분류만 표시: CSCI-04의 직접 비행명령 연결은 추가하지 않음</text>
+<rect x="35" y="450" width="390" height="105" rx="8" fill="#f0f1f3" stroke="#526b84" stroke-width="1.6"/>
+<text x="230.0" y="476" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">항공기 및 Gazebo 실행환경</text>
+<text x="230.0" y="502" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">센서 상태 / 구동기 동작</text>
+<text x="230.0" y="528" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="middle">CSCI가 아닌 제어 대상</text>
+<polyline points="135,340 135,450" fill="none" stroke="#34495e" stroke-width="2"/><path d="M140.00,439.00 L135.0,450.0 L130.00,439.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="35" y="385" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">구동기 명령</text>
+<polyline points="325,450 325,340" fill="none" stroke="#34495e" stroke-width="2" stroke-dasharray="7 5"/><path d="M320.00,351.00 L325.0,340.0 L330.00,351.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="265" y="415" font-size="17" font-weight="normal" fill="#172b4d" text-anchor="start">상태 피드백</text>
+<polyline points="425,300 505,300" fill="none" stroke="#34495e" stroke-width="2"/><path d="M494.00,295.00 L505.0,300.0 L494.00,305.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="430" y="285" font-size="16" font-weight="normal" fill="#172b4d" text-anchor="start">상태</text>
+<polyline points="425,320 455,320 455,495 1170,495 1170,340" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1165.00,351.00 L1170.0,340.0 L1175.00,351.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="630" y="480" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">CSCI-01 Telemetry → UDP → GMS</text>
+<text x="35" y="660" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="start">사용자 ROI·START·조이스틱</text>
+<text x="35" y="687" font-size="20" font-weight="normal" fill="#172b4d" text-anchor="start">→ CSCI-01 운용 입력</text>
+<text x="35" y="815" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: scripts/manager.py, mission_node.cpp, telemetry_udp_bridge / CSCI-01~04 책임 경계</text>
+</g></svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img"><title>실제 비행모드 Stateflow 전이도</title><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#34495e" stroke-width="1.4"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" fill="#172b4d" text-anchor="start">그림 8. 실제 비행모드 Stateflow 전이도</text>
+<rect x="60" y="125" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="195.0" y="151" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">EngineOff</text>
+<text x="195.0" y="180" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 0</text>
+<rect x="550" y="125" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="685.0" y="151" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Idle</text>
+<text x="685.0" y="180" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 1</text>
+<rect x="1040" y="125" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1175.0" y="151" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">MCMode</text>
+<text x="1175.0" y="180" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 2</text>
+<rect x="1040" y="355" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="1175.0" y="381" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">FWTransition</text>
+<text x="1175.0" y="410" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 3</text>
+<rect x="550" y="355" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="685.0" y="381" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">FWMode</text>
+<text x="685.0" y="410" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 4</text>
+<rect x="60" y="355" width="270" height="85" rx="8" fill="#edf4fa" stroke="#526b84" stroke-width="1.6"/>
+<text x="195.0" y="381" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">MCTransition</text>
+<text x="195.0" y="410" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="middle">Mode 5</text>
+<circle cx="35" cy="90" r="7" fill="#172b4d"/>
+<polyline points="35,90 195,90 195,125" fill="none" stroke="#34495e" stroke-width="2"/><path d="M200.00,114.00 L195.0,125.0 L190.00,114.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<polyline points="330,145 550,145" fill="none" stroke="#34495e" stroke-width="2"/><path d="M539.00,140.00 L550.0,145.0 L539.00,150.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="425" y="133" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">①</text>
+<polyline points="550,195 330,195" fill="none" stroke="#34495e" stroke-width="2"/><path d="M341.00,200.00 L330.0,195.0 L341.00,190.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="425" y="225" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">②</text>
+<polyline points="820,145 1040,145" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1029.00,140.00 L1040.0,145.0 L1029.00,150.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="920" y="133" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">③</text>
+<polyline points="1040,195 820,195" fill="none" stroke="#34495e" stroke-width="2"/><path d="M831.00,200.00 L820.0,195.0 L831.00,190.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="920" y="225" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">④</text>
+<polyline points="1250,210 1250,355" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1255.00,344.00 L1250.0,355.0 L1245.00,344.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="1260" y="290" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">⑤</text>
+<polyline points="1100,355 1100,210" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1095.00,221.00 L1100.0,210.0 L1105.00,221.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="1060" y="290" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">⑥</text>
+<polyline points="1040,397 820,397" fill="none" stroke="#34495e" stroke-width="2"/><path d="M831.00,402.00 L820.0,397.0 L831.00,392.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="920" y="380" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">⑦</text>
+<polyline points="550,397 330,397" fill="none" stroke="#34495e" stroke-width="2"/><path d="M341.00,402.00 L330.0,397.0 L341.00,392.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="425" y="380" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">⑧</text>
+<polyline points="195,440 195,495 1370,495 1370,165 1310,165" fill="none" stroke="#34495e" stroke-width="2"/><path d="M1321.00,170.00 L1310.0,165.0 L1321.00,160.00" fill="none" stroke="#34495e" stroke-width="2"/>
+<text x="700" y="485" font-size="22" font-weight="normal" fill="#172b4d" text-anchor="start">⑨</text>
+<text x="45" y="565" font-size="21" font-weight="bold" fill="#172b4d" text-anchor="start">chart_158 전이 조건 (필드명 유지, !는 원문의 ~와 같은 논리 부정)</text>
+<text x="45" y="610" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">① EngineOff → Idle: engine_start_cmd &amp;&amp; system_ready &amp;&amp; !engine_stop_cmd</text>
+<text x="45" y="636" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">② Idle → EngineOff: engine_stop_cmd</text>
+<text x="45" y="662" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">③ Idle → MCMode: flight_start_cmd &amp;&amp; mc_idle_entry_ready</text>
+<text x="45" y="688" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">    &amp;&amp; !flight_stop_cmd &amp;&amp; !engine_stop_cmd</text>
+<text x="45" y="714" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">④ MCMode → Idle: flight_stop_cmd &amp;&amp; mc_idle_entry_ready</text>
+<text x="45" y="740" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">⑤ MCMode → FWTransition: mode_to_fw_cmd &amp;&amp; fw_transition_entry_ready</text>
+<text x="45" y="766" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">⑥ FWTransition → MCMode: fw_transition_abort_complete</text>
+<text x="45" y="792" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">⑦ FWTransition → FWMode: fw_transition_complete</text>
+<text x="45" y="818" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">⑧ FWMode → MCTransition: mode_to_mc_cmd &amp;&amp; mc_transition_entry_ready</text>
+<text x="45" y="844" font-size="19" font-weight="normal" fill="#172b4d" text-anchor="start">⑨ MCTransition → MCMode: mc_transition_complete</text>
+<rect x="45" y="940" width="1310" height="95" rx="8" fill="#f3f4f6" stroke="#526b84" stroke-width="1.6"/>
+<text x="700.0" y="966" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="middle">별도 내부 Phase: 전방 AccelHold → TiltSweep → Complete / AbortReturn → AbortComplete</text>
+<text x="700.0" y="991" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="middle">역방향 DecelHold → TiltSweep → MotorBlend → Complete</text>
+<text x="700.0" y="1016" font-size="18" font-weight="normal" fill="#172b4d" text-anchor="middle">내부 Phase는 위 6개 비행모드와 다른 계층이다. 역천이 Abort 상태는 추가하지 않는다.</text>
+<text x="35" y="1085" font-size="15" font-weight="normal" fill="#526070" text-anchor="start">근거: main.slx chart_158 (모드), chart_257 (전방 phase), chart_286 (역방향 phase) / CSC-03</text>
+</g></svg>

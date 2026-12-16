@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1150" viewBox="0 0 1600 1150" role="img"><title>ROS2 노드·Topic·Service 구성</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 18. ROS2 노드·Topic·Service 구성</text>
+<rect x="40" y="140" width="440" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="260.0" y="170" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">gcs_2d_map_node</text>
+<text x="260.0" y="199" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">GUI 임무 입력 / 상태 표시</text>
+<rect x="620" y="140" width="510" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="875.0" y="170" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">mission_supervisor_node</text>
+<text x="875.0" y="199" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">MissionNode + Planner + Supervisor</text>
+<polyline points="480,170 620,170" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M608.0,165.0 L620,170 L608.0,175.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="620,220 480,220" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M492.0,225.0 L480,220 L492.0,215.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="295" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">GCS → Mission: /tiltrotor/mission/configure (String JSON), start / return_to_base (Trigger)</text>
+<text x="40" y="335" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">Mission → GCS: /tiltrotor/mission/plan, /tiltrotor/mission/supervisor_status</text>
+<rect x="620" y="410" width="510" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="875.0" y="440" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">mission_command_interface_node</text>
+<text x="875.0" y="469" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">command10 검증 Relay</text>
+<polyline points="875,240 875,410" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M880.0,398.0 L875,410 L870.0,398.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="930" y="375" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">command_input</text>
+<rect x="620" y="700" width="510" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="875.0" y="730" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">Simulink ROS2 Interface</text>
+<text x="875.0" y="759" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">명령·제어권 수신 / 상태 송신</text>
+<polyline points="875,510 875,700" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M880.0,688.0 L875,700 L870.0,688.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="900" y="615" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">/tiltrotor/mission/command</text>
+<rect x="40" y="700" width="440" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="260.0" y="730" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">telemetry_gateway</text>
+<text x="260.0" y="759" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">raw27 → GUI 표시 상태</text>
+<polyline points="620,750 480,750" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M492.0,755.0 L480,750 L492.0,745.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="260,700 260,380 70,380 70,240" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M65.0,252.0 L70,240 L75.0,252.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="45" y="650" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">/tiltrotor/state/*</text>
+<polyline points="1130,730 1500,730 1500,190 1130,190" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M1142.0,195.0 L1130,190 L1142.0,185.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="1160" y="450" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">raw27</text>
+<text x="1160" y="477" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">/tiltrotor/</text>
+<text x="1160" y="504" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">telemetry_to_</text>
+<text x="1160" y="531" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">missionComputer</text>
+<rect x="620" y="940" width="510" height="100" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="875.0" y="970" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">ROS/Gazebo Bridge 노드</text>
+<text x="875.0" y="999" font-size="22" font-weight="normal" text-anchor="middle" fill="#172b4d">센서 → 상태 / 제어출력 → 구동기</text>
+<polyline points="805,800 805,940" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M810.0,928.0 L805,940 L800.0,928.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<polyline points="945,940 945,800" fill="none" stroke="#34495e" stroke-width="2.2" stroke-dasharray="8 5"/>
+<path d="M940.0,812.0 L945,800 L950.0,812.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="40" y="885" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">Source Service (SetBool): /tiltrotor/control/request_source → /tiltrotor/control/select_source</text>
+<text x="40" y="1090" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">실선: 명령 흐름 / 점선: 상태 흐름. Service는 별도 요청·응답 계약이며 Topic과 구분한다.</text>
+<text x="35" y="1120" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: mission_node.cpp, command_interface_node.py, telemetry_gateway_node.py, manager.py</text>
+</g></svg>

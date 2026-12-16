@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1050" viewBox="0 0 1400 1050" role="img"><title>MC Home 접근 및 복귀 유도</title><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, NanumGothic, DejaVu Sans, sans-serif" fill="#172b4d">
+<text x="35" y="45" font-size="26" font-weight="bold" text-anchor="start" fill="#172b4d">그림 14. MC Home 접근 및 복귀 유도</text>
+<text x="40" y="110" font-size="23" font-weight="bold" text-anchor="start" fill="#172b4d">(a) 평면: 현재 상태 포착 → 수평 목표 이동</text>
+<circle cx="160" cy="270" r="6" fill="#172b4d"/>
+<circle cx="1150" cy="270" r="6" fill="#172b4d"/>
+<polyline points="160,270 1150,270" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<path d="M1138.0,265.0 L1150,270 L1138.0,275.0" fill="none" stroke="#34495e" stroke-width="2.2"/>
+<text x="85" y="230" font-size="23" font-weight="normal" text-anchor="start" fill="#172b4d">현재 위치 p</text>
+<text x="1080" y="230" font-size="23" font-weight="normal" text-anchor="start" fill="#172b4d">Home</text>
+<circle cx="520" cy="270" r="6" fill="#172b4d"/>
+<text x="420" y="320" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">목표 p_sp (한 번에 제한된 거리만 이동)</text>
+<rect x="130" y="390" width="1120" height="105" rx="7" fill="#edf4fa" stroke="#526b84" stroke-width="1.8"/>
+<text x="690.0" y="420" font-size="23" font-weight="normal" text-anchor="middle" fill="#172b4d">MC 명령: NED X / Y / Z + 절대 Yaw</text>
+<text x="690.0" y="450" font-size="23" font-weight="normal" text-anchor="middle" fill="#172b4d">World 목표 → N = Y−oY, E = X−oX, D = oZ−Z · 현재 Yaw 포착</text>
+<text x="40" y="565" font-size="23" font-weight="bold" text-anchor="start" fill="#172b4d">(b) 측면: 수평 접근과 하강을 함께 수행</text>
+<path d="M 100 865 L 300 840 L 430 820 L 600 850 L 820 865 L 1180 865" fill="none" stroke="#697d5b" stroke-width="3"/>
+<path d="M 120 660 L 350 700 L 650 760 L 1050 790 L 1180 790 L 1180 850" fill="none" stroke="#25738c" stroke-width="3"/>
+<path d="M 120 790 L 300 765 L 430 745 L 600 775 L 820 790 L 1180 790" fill="none" stroke="#a07c37" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="140" y="625" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">현재 기체 고도</text>
+<text x="470" y="680" font-size="22" font-weight="normal" text-anchor="start" fill="#172b4d">수평 ≤ 2 m/s · 하강 ≤ 0.3 m/s</text>
+<text x="550" y="830" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">지형 Corridor + 이격 하한</text>
+<text x="1080" y="910" font-size="20" font-weight="normal" text-anchor="start" fill="#172b4d">Home 고정 하강</text>
+<text x="40" y="960" font-size="21" font-weight="normal" text-anchor="start" fill="#172b4d">지형 하한·추종오차 Gate 적용 → Home 안정화 → 착륙 → 사용자 접촉 확인 → 정지</text>
+<text x="35" y="1020" font-size="17" font-weight="normal" text-anchor="start" fill="#526070">근거: supervisor_recon.cpp, supervisor_flight.cpp, recon.cpp mc_home_corridor_floor / 식 (23)</text>
+</g></svg>

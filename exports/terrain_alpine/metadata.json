@@ -1,0 +1,33 @@
+{
+  "source_world": "gazebo/worlds/tiltrotor_alpine.sdf",
+  "source_image": "gazebo/materials/textures/Heightmap_alpine.png",
+  "source_image_sha256": "3539eefe5da5ed95b97e4daf982ea79a594971ee96726d0e4e4147d2b49ea3f7",
+  "image_size": [
+    513,
+    513
+  ],
+  "png_bit_depth": 16,
+  "height_range_m": [
+    8.0,
+    239.56517028808594
+  ],
+  "nominal_xy_extent_m": [
+    -1000.0,
+    1000.0,
+    -1000.0,
+    1000.0
+  ],
+  "nominal_grid_spacing_m": 3.90625,
+  "matrix_layout": "z_world_m[y_index,x_index]; y increases south to north; x increases west to east",
+  "peak_nominal_xy_m": [
+    421.875,
+    332.03125
+  ],
+  "gz_imageheightmap_info": "513 513 0 1",
+  "normalization": "Installed gz-common5 ImageHeightmap FillHeightMap, sizeZ/(MaxElevation-MinElevation); 16-bit image preserved",
+  "source_world_sha256": "e854bd52415c52fbbb5d656f459879b881a013324d7f63760ad36d09b2173c1c",
+  "height_world_z_sha256": "85cdf71fe3d623ede0b53d6c49683f05e1c955d5c442944947f3ef85910df656",
+  "world_z_offset_m": 8.0,
+  "validation": "All 263169 samples agree with installed ImageHeightmap, height scale 231.565166585427m plus World Z offset 8.0m; no live collision validation",
+  "limitations": "Nominal SDF footprint grid. DART collision grid may use size/vertex_count rather than size/(vertex_count-1), yielding a boundary/spacing difference. Separate models excluded."
+}

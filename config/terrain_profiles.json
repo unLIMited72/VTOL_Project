@@ -1,0 +1,14 @@
+{
+  "alpine": {
+    "world": "gazebo/worlds/tiltrotor_alpine.sdf",
+    "terrain_dir": "exports/terrain_alpine",
+    "hashes": {
+      "gazebo/worlds/tiltrotor_alpine.sdf": "e854bd52415c52fbbb5d656f459879b881a013324d7f63760ad36d09b2173c1c",
+      "gazebo/materials/textures/Heightmap_alpine.png": "3539eefe5da5ed95b97e4daf982ea79a594971ee96726d0e4e4147d2b49ea3f7",
+      "exports/terrain_alpine/height_world_z.float32": "85cdf71fe3d623ede0b53d6c49683f05e1c955d5c442944947f3ef85910df656",
+      "exports/terrain_alpine/metadata.json": "88c37c6b440c762a67b8fc7b97e71322fcd63d238b758cfed1d952b708330874",
+      "exports/terrain_alpine/terrain_height_grid.npz": "d2cf7340e9dea0651eb33618abbe8c2b1b60702dc74e1e802259637d008f8d0c",
+      "gazebo/Landing_Sign/landing-sign-alpine.sdf": "881bc356be53a3c77a0245b224e856573ca40f086f970b368324d1bd48541ca9"
+    }
+  }
+}

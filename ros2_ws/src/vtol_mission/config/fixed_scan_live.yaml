@@ -1,0 +1,6 @@
+/**:
+  ros__parameters:
+    stage23.timeout.stabilize_s: 600.0
+    # Full GUI/payload run measured up to 0.921s telemetry gaps.
+    # Match the existing 1s no-simulation-progress guard; do not relax it.
+    telemetry_timeout_s: 1.0
